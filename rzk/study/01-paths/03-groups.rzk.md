@@ -1,5 +1,5 @@
 # 1.3. Paths and group isomorphisms
-[Study plan](plan.md#groups) · Uses [1.1](01-01-paths.rzk.md).
+[Study plan](../plan.md#groups) · Uses [1.1](01-paths.rzk.md).
 
 In 1.2 a path of types moved a label. A group has a multiplication as
 well as a carrier. What stops a path of groups from scrambling the table?
@@ -70,4 +70,4 @@ map explicitly in 1.3.2 so the last check computes.
   : first (path-iso G G refl) x = x := ?atRest
 ```
 
-[Next, try the reverse direction on a coordinate swap](01-04-swap.rzk.md).
+[Next, try the reverse direction on a coordinate swap](04-swap.rzk.md).

@@ -1,10 +1,10 @@
 # 1.1. What can a path do?
-[Study plan](plan.md#paths)
+[Study plan](../plan.md#paths)
 
 Suppose a program carries a value of type P(x). An equality p from x to y
 lets us reuse it at type P(y). If x and y coincide, the input and output
 types agree. Must the value stay the same? Keep this question for the
-[next worksheet](01-02-loops.rzk.md).
+[next worksheet](02-loops.rzk.md).
 
 ```rzk
 #lang rzk-1

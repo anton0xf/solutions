@@ -1,5 +1,5 @@
 # 1.2. Detect a loop with a switch
-[Study plan](plan.md#loops)
+[Study plan](../plan.md#loops)
 
 Imagine two wires running around a ring. Join each end to its own start
 or cross the connections at the seam. Follow one wire for a full turn.
@@ -16,7 +16,7 @@ are you on?
 
 The circle has a point constructor and a path constructor. Both `turn`
 and `refl` run from north to north. Why can't we use path induction
-to show they agree? In [1.1.1](01-01-paths.rzk.md) the second endpoint
+to show they agree? In [1.1.1](01-paths.rzk.md) the second endpoint
 varied. Try writing the goal p = refl when p goes from north to an
 arbitrary y. Do the two sides even have the same type?
 
@@ -92,4 +92,4 @@ First derive the equality needed by detect, then finish the argument.
 **Optional.** Does returning to the starting wire after two turns show
 that two turns equal reflexivity? Try a detector with three wires.
 
-[Next, ask which paths preserve group operations](01-03-groups.rzk.md).
+[Next, ask which paths preserve group operations](03-groups.rzk.md).

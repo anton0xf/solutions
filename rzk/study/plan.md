@@ -8,8 +8,8 @@ Start with [1.1](#paths). Follow **1.1–1.4 → 3.1–3.3**, then return
 to chapter 2 before chapter 4. Chapter 2 explains uniqueness of composition,
 which we can postpone while working with shapes.
 
-Each numbered worksheet lives in its chapter below. For example, exercise
-1.4.2 is in `01-04-swap.rzk.md`. The [project file](rzk.yaml) loads these
+Each chapter has a folder. Files are numbered within their chapter. For example, exercise
+1.4.2 is in `01-paths/04-swap.rzk.md`. The [project file](rzk.yaml) loads these
 worksheets in study order independently of the parent project.
 
 From the repository root, with Rzk 0.11.6 on PATH, run
@@ -31,78 +31,94 @@ For **1–2**, use the [HoTT Book](https://homotopytypetheory.org/book/).
 For **3–6**, section numbers refer to [Riehl and Shulman](https://arxiv.org/abs/1705.07442).
 Try stating each result in Rzk before looking at the linked sHoTT proofs.
 
+<a id="chapter-1"></a>
+
 ### 1. Paths and transport · HoTT §§2.1–2.4, 2.14 and 6.4
+[Browse 01-paths](01-paths/)
+
 <a id="paths"></a>
 
-**[1.1. What can a path do?](01-01-paths.rzk.md)**
+**[1.1. What can a path do?](01-paths/01-paths.rzk.md)**
 
-- [1.1.1 Read path induction](01-01-paths.rzk.md#111-read-path-induction)
-- [1.1.2 Predict which side computes](01-01-paths.rzk.md#112-predict-which-side-computes)
-- [1.1.3 Carry a value](01-01-paths.rzk.md#113-carry-a-value)
+- [1.1.1 Read path induction](01-paths/01-paths.rzk.md#111-read-path-induction)
+- [1.1.2 Predict which side computes](01-paths/01-paths.rzk.md#112-predict-which-side-computes)
+- [1.1.3 Carry a value](01-paths/01-paths.rzk.md#113-carry-a-value)
 
 <a id="loops"></a>
 
-**[1.2. Detect a loop with a switch](01-02-loops.rzk.md)**
+**[1.2. Detect a loop with a switch](01-paths/02-loops.rzk.md)**
 
-- [1.2.1 Distinguish the wire labels](01-02-loops.rzk.md#121-distinguish-the-wire-labels)
-- [1.2.2 Detect a nontrivial path in the universe](01-02-loops.rzk.md#122-detect-a-nontrivial-path-in-the-universe)
-- [1.2.3 Transfer the test to the circle](01-02-loops.rzk.md#123-transfer-the-test-to-the-circle)
+- [1.2.1 Distinguish the wire labels](01-paths/02-loops.rzk.md#121-distinguish-the-wire-labels)
+- [1.2.2 Detect a nontrivial path in the universe](01-paths/02-loops.rzk.md#122-detect-a-nontrivial-path-in-the-universe)
+- [1.2.3 Transfer the test to the circle](01-paths/02-loops.rzk.md#123-transfer-the-test-to-the-circle)
 
 <a id="groups"></a>
 
-**[1.3. Paths and group isomorphisms](01-03-groups.rzk.md)**
+**[1.3. Paths and group isomorphisms](01-paths/03-groups.rzk.md)**
 
-- [1.3.1 Read the structure](01-03-groups.rzk.md#131-read-the-structure)
-- [1.3.2 Package an isomorphism](01-03-groups.rzk.md#132-package-an-isomorphism)
-- [1.3.3 Read an isomorphism from a path](01-03-groups.rzk.md#133-read-an-isomorphism-from-a-path)
+- [1.3.1 Read the structure](01-paths/03-groups.rzk.md#131-read-the-structure)
+- [1.3.2 Package an isomorphism](01-paths/03-groups.rzk.md#132-package-an-isomorphism)
+- [1.3.3 Read an isomorphism from a path](01-paths/03-groups.rzk.md#133-read-an-isomorphism-from-a-path)
 
 <a id="swap"></a>
 
-**[1.4. A loop of groups](01-04-swap.rzk.md)**
+**[1.4. A loop of groups](01-paths/04-swap.rzk.md)**
 
-- [1.4.1 Exchange the factors](01-04-swap.rzk.md#141-exchange-the-factors)
-- [1.4.2 Build the automorphism](01-04-swap.rzk.md#142-build-the-automorphism)
-- [1.4.3 Turn the symmetry into a loop](01-04-swap.rzk.md#143-turn-the-symmetry-into-a-loop)
-- [1.4.4 Detect the loop](01-04-swap.rzk.md#144-detect-the-loop)
+- [1.4.1 Exchange the factors](01-paths/04-swap.rzk.md#141-exchange-the-factors)
+- [1.4.2 Build the automorphism](01-paths/04-swap.rzk.md#142-build-the-automorphism)
+- [1.4.3 Turn the symmetry into a loop](01-paths/04-swap.rzk.md#143-turn-the-symmetry-into-a-loop)
+- [1.4.4 Detect the loop](01-paths/04-swap.rzk.md#144-detect-the-loop)
 
 **Further practice.** After 1.1, revisit concatenation by path induction. Change which path
 you eliminate first. Which unit law now holds by computation? Prove both
 unit laws and associativity. Define the action of a function on paths
 and transport in a family. Derive naturality of a homotopy.
 
+<a id="chapter-2"></a>
+
 ### 2. Contractibility · HoTT §§3.3, 3.11 and 4.2
+[Browse 02-contractibility](02-contractibility/)
+
 Contract the type of pairs (y, p) with p a path from a fixed x to y.
 Prove that paths between any two points of a contractible type form a
 contractible type. Compare uniqueness of a candidate with contractibility
 of the pair consisting of the candidate and its witness.
 
+<a id="chapter-3"></a>
+
 ### 3. [Shapes and extension types](https://rzk-lang.github.io/sHoTT/simplicial-hott/02-simplicial-type-theory.rzk/) · §§2–3
+[Browse 03-shapes](03-shapes/)
+
 <a id="square"></a>
 
-**[3.1. Read a square](03-01-square.rzk.md)**
+**[3.1. Read a square](03-shapes/01-square.rzk.md)**
 
-- [3.1.1 Complete both routes](03-01-square.rzk.md#311-complete-both-routes)
-- [3.1.2 Find a common diagonal](03-01-square.rzk.md#312-find-a-common-diagonal)
+- [3.1.1 Complete both routes](03-shapes/01-square.rzk.md#311-complete-both-routes)
+- [3.1.2 Find a common diagonal](03-shapes/01-square.rzk.md#312-find-a-common-diagonal)
 
 <a id="cut"></a>
 
-**[3.2. Cut along the diagonal](03-02-cut.rzk.md)**
+**[3.2. Cut along the diagonal](03-shapes/02-cut.rzk.md)**
 
-- [3.2.1 The lower triangle](03-02-cut.rzk.md#321-the-lower-triangle)
-- [3.2.2 The upper triangle](03-02-cut.rzk.md#322-the-upper-triangle)
+- [3.2.1 The lower triangle](03-shapes/02-cut.rzk.md#321-the-lower-triangle)
+- [3.2.2 The upper triangle](03-shapes/02-cut.rzk.md#322-the-upper-triangle)
 
 <a id="glue"></a>
 
-**[3.3. Glue two triangles](03-03-glue.rzk.md)**
+**[3.3. Glue two triangles](03-shapes/03-glue.rzk.md)**
 
-- [3.3.1 Check the overlap](03-03-glue.rzk.md#331-check-the-overlap)
-- [3.3.2 Cover the square](03-03-glue.rzk.md#332-cover-the-square)
+- [3.3.1 Check the overlap](03-shapes/03-glue.rzk.md#331-check-the-overlap)
+- [3.3.2 Cover the square](03-shapes/03-glue.rzk.md#332-cover-the-square)
 
 **Further practice.** After 3.3, transpose a square twice. Construct both degenerate
 triangles from a single arrow. Describe a tetrahedron by coordinate
 inequalities, then omit one face at a time to obtain its four horns.
 
+<a id="chapter-4"></a>
+
 ### 4. [Segal types](https://rzk-lang.github.io/sHoTT/simplicial-hott/05-segal-types.rzk/) · §5
+[Browse 04-segal-types](04-segal-types/)
+
 Fix two consecutive arrows. Let the third edge and the triangle filling
 vary together. Assuming this type of pairs is contractible, extract a
 composite and compare it with any candidate. Apply this twice to the
@@ -110,13 +126,21 @@ cut square to equate the two composites. Derive the unit laws from the
 degenerate triangles, then tackle associativity. Compare with an ordinary
 category when all hom-types are sets.
 
+<a id="chapter-5"></a>
+
 ### 5. [Functors and transformations](https://rzk-lang.github.io/sHoTT/simplicial-hott/06-2cat-of-segal-types.rzk/) · §6
+[Browse 05-functors](05-functors/)
+
 Map arrows and triangles along a function. Prove preservation of identities
 and composition, tracking which steps need the Segal condition. Given an
 arrow α from F to G in the function type and an arrow f in the domain,
 inspect the square (t, s) ↦ α(s)(f(t)). Identify its edges and apply **4**.
 
+<a id="chapter-6"></a>
+
 ### 6. [Families and Yoneda](https://rzk-lang.github.io/sHoTT/simplicial-hott/08-covariant.rzk/) · §§7–9
+[Browse 06-yoneda](06-yoneda/)
+
 Fix the starting point of a lift to get covariant action. Fix its endpoint
 to get contravariant action. Show that Hom(−, a) has the latter structure.
 For a fiberwise map, compare the image of a lift with the chosen lift

@@ -1,5 +1,5 @@
 # 3.3. Glue two triangles
-[Study plan](plan.md#glue)
+[Study plan](../plan.md#glue)
 
 Suppose we know the two triangles but have forgotten the original square.
 How much of it can we recover? Prescribing just the four outside edges
@@ -25,7 +25,7 @@ path between the two triangles?
 ## 3.3.2. Cover the square
 For each (t, s), decide which triangle can accept those coordinates.
 On the other half, remember how you placed the upper triangle in
-[worksheet 3.2](03-02-cut.rzk.md). Why is the overlap harmless even though
+[worksheet 3.2](02-cut.rzk.md). Why is the overlap harmless even though
 both inequalities hold there?
 
 ```rzk

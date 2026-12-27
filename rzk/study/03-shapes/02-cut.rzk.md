@@ -1,5 +1,5 @@
 # 3.2. Cut along the diagonal
-[Study plan](plan.md#cut)
+[Study plan](../plan.md#cut)
 
 The bottom and right edges trace a → b → d. To relate them to a → d,
 keep the part of the square below the diagonal, including the diagonal itself.
@@ -23,7 +23,7 @@ Which endpoint of f must agree with which endpoint of g?
 
 ## 3.2.1. The lower triangle
 Use σ itself on the smaller domain. The type checks all three edges,
-including the diagonal from [worksheet 3.1](03-01-square.rzk.md).
+including the diagonal from [worksheet 3.1](01-square.rzk.md).
 
 ```rzk
 #def lower (A : U) (σ : Square → A)
@@ -44,4 +44,4 @@ land at c. Find a change of coordinates that fixes the diagonal.
 ```
 
 Both triangles have the same third edge. What would be lost if the
-third edges only shared their endpoints? [Try gluing them](03-03-glue.rzk.md).
+third edges only shared their endpoints? [Try gluing them](03-glue.rzk.md).

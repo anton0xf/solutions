@@ -1,5 +1,5 @@
 # 1.4. A loop of groups
-[Study plan](plan.md#swap) · Uses [1.3](01-03-groups.rzk.md).
+[Study plan](../plan.md#swap) · Uses [1.3](03-groups.rzk.md).
 
 Can an automorphism move a point while leaving the multiplication table
 intact? Try the Klein four-group, pairs of bits with componentwise XOR.
@@ -92,4 +92,4 @@ for the second claim. As in 1.2, E stands for any desired conclusion.
 Why does this argument fail for the trivial group? Which type in this
 example has two distinguishable paths, and which one satisfies SetLaw?
 
-[Continue with directed edges in 3.1](03-01-square.rzk.md).
+[Continue with directed edges in 3.1](../03-shapes/01-square.rzk.md).

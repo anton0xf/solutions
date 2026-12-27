@@ -1,5 +1,5 @@
 # 3.1. Read a square
-[Study plan](plan.md#square)
+[Study plan](../plan.md#square)
 
 A naturality square has two routes from the same source to the same target.
 Which operation from 1.1 would require reversing a directed interval?
@@ -62,4 +62,4 @@ Go directly from a to d. Can you do this without a case split?
 ```
 
 Predict what happens to each of the five edges when you exchange the axes.
-[Use that symmetry to cut the square](03-02-cut.rzk.md).
+[Use that symmetry to cut the square](02-cut.rzk.md).
