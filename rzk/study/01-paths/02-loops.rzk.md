@@ -36,63 +36,122 @@ form of contradiction throughout.
 ```
 
 ## 1.2.2. Detect a nontrivial path in the universe
-A path s from Bit to itself lives in U. Observe it by carrying off
-in the family that assigns each type to itself.
+How can we build a path that swaps two labels? Start with what we
+already have. Transport turns a path of types into a function. Reversing
+the path gives an inverse, so the function is an equivalence.
 
-![The same input has two different observed outputs under the stated hypothesis.](figures/1.2.2-observe.svg)
+**A. Recognize an equivalence.** We use bi-invertibility from
+[the HoTT Book](https://homotopytypetheory.org/book/), §4.3.
+We ask separately for a left and a right inverse. The same function
+may serve both roles. First prove that the identity has both.
 
 ```rzk
-#def observe (s : Bit = Bit) : Bit
-  := carry U (\ X → X) Bit Bit s off
+#def BiInv (A B : U) (f : A → B) : U :=
+  Σ (_ : Σ (g : B → A) , ((x : A) → g (f x) = x)) ,
+  (Σ (h : B → A) , ((y : B) → f (h y) = y))
+
+#def Equiv (A B : U) : U := Σ (f : A → B) , BiInv A B f
+
+#def identity-biinv (A : U) : BiInv A A (\ x → x) := ?identityBiInv
+
+#def coerce (A B : U) (p : A = B) : A → B :=
+  carry U (\ X → X) A B p
+
+#def coerce-biinv (A B : U) (p : A = B)
+  : BiInv A B (coerce A B p) := ?coerceBiInv
+
+#def path-equiv (A B : U) (p : A = B) : Equiv A B :=
+  (coerce A B p , coerce-biinv A B p)
+```
+
+For coerce-biinv, let B vary in path induction. What happens to coerce
+in the reflexive case?
+
+**B. Go backwards.** Univalence says that path-equiv is itself an
+equivalence for every A and B. We pass this axiom explicitly as u.
+Which inverse supplies a path whose image under path-equiv is e?
+Use both fields of that inverse to recover the path and its law together.
+
+```rzk
+#def Univalence : U :=
+  (A B : U) → BiInv (A = B) (Equiv A B) (path-equiv A B)
+
+#def realize-equiv (u : Univalence) (A B : U) (e : Equiv A B)
+  : Σ (p : A = B) , (path-equiv A B p = e) := ?realizeEquiv
+```
+
+**C. Build the switch.** Define flip by exchanging off and on. Prove
+by cases that flipping twice restores the input. Use this proof twice.
+
+```rzk
+#def flip (b : Bit) : Bit := ?flip
+
+#def flip-twice (b : Bit) : flip (flip b) = b := ?flipTwice
+
+#def flip-equiv : Equiv Bit Bit := (flip , ?flipBiInv)
+```
+
+**D. Test the switch.** Define s from the path supplied by realize-equiv.
+To derive moves, apply map-path to the accompanying equality of
+equivalences, observing each forward map at off. The law is a proof.
+Rzk cannot compute through the parameter u by reduction alone.
+
+```rzk
+#def observe (p : Bit = Bit) : Bit := coerce Bit Bit p off
 
 #def stationary : observe refl = off := refl
 
-#def detect (s : Bit = Bit) (moves : observe s = on)
-  (E : U) (same : refl =_{Bit = Bit} s) : E
-  := ?detect
+#def s (u : Univalence) : Bit = Bit := ?switchPath
+
+#def moves (u : Univalence) : observe (s u) = on := ?moves
 ```
 
-Hint. Apply observe to same, then use moves. Which two labels would agree?
+![Compare the values observed after transport along reflexivity and the switch path.](figures/1.2.2-observe.svg)
 
-**Assumption.** We take s and moves as inputs. A function swapping the
-labels is easy to write, but its type is Bit → Bit. To obtain s from
-that equivalence one could use univalence with its transport rule.
-We assume only the indicated behavior at off. No global axiom is added.
+If the two paths agreed, what would observe tell us about their outputs?
+
+```rzk
+#def detect (u : Univalence) (E : U) (same : refl =_{Bit = Bit} s u)
+  : E := ?detect
+```
+
+Compare [The HoTT Game, Working with the Circle, Part 2](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-0.html).
+Where does Cubical Agda obtain the path corresponding to flip?
 
 ## 1.2.3. Transfer the test to the circle
 To define a family on Circle, choose its fiber at north and say how the
 fiber is identified with itself along turn. The generated recursor takes
 exactly these data after the target universe. For straight wiring use
-s = refl. For crossed wiring take s and moves from 1.2.2.
+`refl`. For crossed wiring use `s u` from 1.2.2.
 
-The crossed example swaps both labels. The proof only needs the image of off.
+The proof only needs the image of off.
 
 ![Two possible wirings over one trip around the circle, drawn with the ring cut at north.](figures/1.2.3-seams.svg)
 
 ```rzk
-#def wires (s : Bit = Bit) : Circle → U := rec-Circle U Bit s
+#def wires (pBit : Bit = Bit) : Circle → U := rec-Circle U Bit pBit
 
-#def read-loop (s : Bit = Bit) (p : north = north) : Bit = Bit
-  := map-path Circle U (wires s) north north p
+#def read-loop (pBit : Bit = Bit) (p : north = north) : Bit = Bit
+  := map-path Circle U (wires pBit) north north p
 
-#def read-still (s : Bit = Bit) : read-loop s refl = refl := refl
+#def read-still (pBit : Bit = Bit) : read-loop pBit refl = refl := refl
 
-#def read-turn (s : Bit = Bit) : read-loop s turn = s
-  := compute-rec-Circle-turn U Bit s
+#def read-turn (pBit : Bit = Bit) : read-loop pBit turn = pBit
+  := compute-rec-Circle-turn U Bit pBit
 ```
 
 Try replacing the last proof by refl. The recursor computes directly
 at the point. Its action on the generating path comes with a proof.
 
-If turn were reflexivity, what would read-loop tell us about s?
+If turn were reflexivity, what would read-loop tell us about its input path?
 First derive the equality needed by detect, then finish the argument.
 
 ```rzk
-#def collapse (s : Bit = Bit) (same : refl =_{north = north} turn)
-  : refl =_{Bit = Bit} s
+#def collapse (pBit : Bit = Bit) (same : refl =_{north = north} turn)
+  : refl =_{Bit = Bit} pBit
   := ?collapse
 
-#def distinguish-turn (s : Bit = Bit) (moves : observe s = on)
+#def distinguish-turn (u : Univalence)
   (E : U) (same : refl =_{north = north} turn) : E
   := ?distinguish
 ```
