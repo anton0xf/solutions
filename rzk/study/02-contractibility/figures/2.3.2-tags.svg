@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="223" viewBox="0 0 760 223" font-family="DejaVu Sans, sans-serif">
+<title>Both outputs project to a, but their labels differ. An equality of outputs would identify off and on.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
+<rect width="760" height="223" fill="#101b31" rx="16"/>
+<rect x="90" y="76" width="160" height="52" rx="12" fill="#203453"/>
+<text x="170" y="109.6" fill="#f1f5ff" font-size="23" text-anchor="middle">(a, off)</text>
+<path d="M170 76 L330 32" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M170 128 L170 173" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="170" y="203.6" fill="#c4abff" font-size="23" text-anchor="middle">off</text>
+<rect x="510" y="76" width="160" height="52" rx="12" fill="#203453"/>
+<text x="590" y="109.6" fill="#f1f5ff" font-size="23" text-anchor="middle">(a, on)</text>
+<path d="M590 76 L430 32" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M590 128 L590 173" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="590" y="203.6" fill="#c4abff" font-size="23" text-anchor="middle">on</text>
+<text x="380" y="35.6" fill="#5eead4" font-size="23" text-anchor="middle">a</text>
+<text x="380" y="72.9" fill="#5eead4" font-size="18" text-anchor="middle">first</text>
+<text x="380" y="167.9" fill="#c4abff" font-size="18" text-anchor="middle">second</text>
+</svg>

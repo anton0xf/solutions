@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210" font-family="DejaVu Sans, sans-serif">
+<title>Each trip remembers its own endpoint and a path to that endpoint.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="210" fill="#101b31" rx="16"/>
+<path d="M82 115 Q190 55 282 55" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="312" y="62.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y₁</text>
+<text x="589" y="62.6" fill="#c4abff" font-size="23" text-anchor="middle">(y₁, p₁)</text>
+<path d="M82 115 Q190 115 361 115" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="391" y="122.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y₂</text>
+<text x="589" y="122.6" fill="#5eead4" font-size="23" text-anchor="middle">(y₂, p₂)</text>
+<path d="M82 115 Q190 175 444 175" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="474" y="182.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y₃</text>
+<text x="589" y="182.6" fill="#ffc36b" font-size="23" text-anchor="middle">(y₃, p₃)</text>
+<text x="54" y="122.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="589" y="23.6" fill="#aec2db" font-size="17" text-anchor="middle">trip</text>
+</svg>

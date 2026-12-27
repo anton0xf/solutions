@@ -18,6 +18,8 @@ goal family, reflexive case, endpoint and path.
 For example, applying a function to both ends of a path gives a path
 between the results. At reflexivity the two results coincide.
 
+![Follow p and q from x to z. How could you travel back?](figures/1.1.1-routes.svg)
+
 ```rzk
 #def map-path (A B : U) (f : A → B) (x y : A) (p : x = y)
   : f x = f y
@@ -41,6 +43,8 @@ the endpoint of q. What can you return when q is reflexivity?
 Try reflexivity for both laws. For the remaining goal, let the endpoint
 of p vary. If you change which argument you induct on in 1.1.1, try again.
 
+![The stationary step can occur before or after p.](figures/1.1.2-units.svg)
+
 ```rzk
 #def join-right (A : U) (x y : A) (p : x = y)
   : join-path A x y y p refl = p
@@ -54,6 +58,8 @@ of p vary. If you change which argument you induct on in 1.1.1, try again.
 ## 1.1.3. Carry a value
 For transport, the goal family returns a function. When the path is
 reflexivity we can use the identity function.
+
+![Transport along p carries a value from the fiber P(x) to P(y).](figures/1.1.3-transport.svg)
 
 ```rzk
 #def carry (A : U) (P : A → U) (x y : A) (p : x = y)

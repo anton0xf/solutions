@@ -25,6 +25,8 @@ If off equalled on, transporting the unique value of Unit along that
 equality could produce a value of any requested type E. We use this
 form of contradiction throughout.
 
+![A hypothetical equality of labels would transport a value of Unit into E.](figures/1.2.1-labels.svg)
+
 ```rzk
 #def label (E : U) (b : Bit) : U
   := match b (off ⇒ Unit | on ⇒ E)
@@ -36,6 +38,8 @@ form of contradiction throughout.
 ## 1.2.2. Detect a nontrivial path in the universe
 A path s from Bit to itself lives in U. Observe it by carrying off
 in the family that assigns each type to itself.
+
+![The same input has two different observed outputs under the stated hypothesis.](figures/1.2.2-observe.svg)
 
 ```rzk
 #def observe (s : Bit = Bit) : Bit
@@ -60,6 +64,10 @@ To define a family on Circle, choose its fiber at north and say how the
 fiber is identified with itself along turn. The generated recursor takes
 exactly these data after the target universe. For straight wiring use
 s = refl. For crossed wiring take s and moves from 1.2.2.
+
+The crossed example swaps both labels. The proof only needs the image of off.
+
+![Two possible wirings over one trip around the circle, drawn with the ring cut at north.](figures/1.2.3-seams.svg)
 
 ```rzk
 #def wires (s : Bit = Bit) : Circle → U := rec-Circle U Bit s

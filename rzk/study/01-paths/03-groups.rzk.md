@@ -12,6 +12,8 @@ law says the carrier is a set. That still allows paths between *groups*
 to have interesting behavior. We use both unit and inverse laws to keep
 the definition familiar.
 
+![The group is a nested dependent pair whose later fields use earlier ones.](figures/1.3.1-fields.svg)
+
 ```rzk
 #lang rzk-1
 
@@ -47,6 +49,8 @@ An invertible map preserving multiplication automatically preserves the
 unit and inverses. We record just the two inverse equations and the
 multiplication equation. Build the identity example first.
 
+![An isomorphism preserves multiplication. Compare both routes from G × G to H.](figures/1.3.2-product.svg)
+
 ```rzk
 #def Iso (G H : Group) : U :=
   Σ (f : carrier G → carrier H) ,
@@ -62,6 +66,8 @@ multiplication equation. Build the identity example first.
 Keep G fixed and let H vary. Which example above handles reflexivity?
 Then check what the forward map does at reflexivity. Use the identity
 map explicitly in 1.3.2 so the last check computes.
+
+![A path between groups induces a map between their carriers.](figures/1.3.3-underlying.svg)
 
 ```rzk
 #def path-iso (G H : Group) (p : G = H) : Iso G H := ?pathIso

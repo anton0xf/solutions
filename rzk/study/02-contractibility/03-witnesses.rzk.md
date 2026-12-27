@@ -15,6 +15,8 @@ If the complete output type is contractible, extract a preferred answer.
 Show that every certified answer agrees with it by projecting a path.
 Do you need any assumption on P?
 
+![Project a path of certified solutions to a path of answers.](figures/2.3.1-projection.svg)
+
 ```rzk
 #def answer (A : U) (P : A → U) (C : Contractible (Solutions A P))
   : A := ?answer
@@ -30,6 +32,8 @@ two tagged outputs agree on the answer. Then compare two outputs with
 the very same answer a. Unlike 2.1.3 the second projection now has a
 fixed codomain.
 
+![Both outputs project to a, but their labels differ. An equality of outputs would identify off and on.](figures/2.3.2-tags.svg)
+
 ```rzk
 #def Tagged (A : U) : U := Solutions A (\ x → Bit)
 
@@ -41,6 +45,7 @@ fixed codomain.
 ```
 
 ## 2.3.3. Refute the converse
+Return to the [two tags in 2.3.2](#232-tag-the-same-answer-twice).
 Combine compare-tags with separate from 1.2. As before, deriving any
 requested E expresses contradiction. Why does this step only need an
 inhabitant of A? Instantiate it with the stationary trip on the circle.

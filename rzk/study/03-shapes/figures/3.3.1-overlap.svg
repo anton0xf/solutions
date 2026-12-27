@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="255" viewBox="0 0 760 255" font-family="DejaVu Sans, sans-serif">
+<title>At any point on the diagonal, the two boundary clauses give the same value of h.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="255" fill="#101b31" rx="16"/>
+<polygon points="76,219 258,219 258,37" fill="#184549"/>
+<polygon points="76,219 76,37 258,37" fill="#392f5b"/>
+<path d="M81 219 H251" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M258 214 V44" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M76 214 V44" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M81 37 H251" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M81 214 L252 43" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<circle cx="76" cy="219" r="4" fill="#f1f5ff"/>
+<text x="56" y="225.6" fill="#f1f5ff" font-size="20" text-anchor="middle">a</text>
+<circle cx="258" cy="219" r="4" fill="#f1f5ff"/>
+<text x="278" y="225.6" fill="#f1f5ff" font-size="20" text-anchor="middle">b</text>
+<circle cx="76" cy="37" r="4" fill="#f1f5ff"/>
+<text x="56" y="43.6" fill="#f1f5ff" font-size="20" text-anchor="middle">c</text>
+<circle cx="258" cy="37" r="4" fill="#f1f5ff"/>
+<text x="278" y="43.6" fill="#f1f5ff" font-size="20" text-anchor="middle">d</text>
+<circle cx="167.0" cy="128.0" r="7" fill="#f1f5ff"/>
+<text x="122" y="89.6" fill="#c4abff" font-size="23" text-anchor="middle">H</text>
+<text x="211" y="181.6" fill="#5eead4" font-size="23" text-anchor="middle">L</text>
+<path d="M177 128 H374" fill="none" stroke="#aec2db" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="535" y="90.6" fill="#5eead4" font-size="23" text-anchor="middle">L (t, t)</text>
+<text x="535" y="135.6" fill="#ffc36b" font-size="23" text-anchor="middle">h t</text>
+<text x="535" y="180.6" fill="#c4abff" font-size="23" text-anchor="middle">H (t, t)</text>
+</svg>

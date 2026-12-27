@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="DejaVu Sans, sans-serif">
+<title>Both routes go from a at bottom left to d at top right. Neither reverses an edge.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
+<rect width="760" height="250" fill="#101b31" rx="16"/>
+<path d="M81 214 H247" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M254 209 V43" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M76 209 V43" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M81 36 H247" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<circle cx="76" cy="214" r="4" fill="#f1f5ff"/>
+<text x="56" y="220.6" fill="#f1f5ff" font-size="20" text-anchor="middle">a</text>
+<circle cx="254" cy="214" r="4" fill="#f1f5ff"/>
+<text x="274" y="220.6" fill="#f1f5ff" font-size="20" text-anchor="middle">b</text>
+<circle cx="76" cy="36" r="4" fill="#f1f5ff"/>
+<text x="56" y="42.6" fill="#f1f5ff" font-size="20" text-anchor="middle">c</text>
+<circle cx="254" cy="36" r="4" fill="#f1f5ff"/>
+<text x="274" y="42.6" fill="#f1f5ff" font-size="20" text-anchor="middle">d</text>
+<path d="M357 76 h40" fill="none" stroke="#5eead4" stroke-width="4"/>
+<text x="558" y="82.9" fill="#f1f5ff" font-size="21" text-anchor="middle">a → b → d</text>
+<path d="M357 136 h40" fill="none" stroke="#c4abff" stroke-width="4"/>
+<text x="558" y="142.9" fill="#f1f5ff" font-size="21" text-anchor="middle">a → c → d</text>
+<text x="534" y="200.9" fill="#aec2db" font-size="18" text-anchor="middle">t increases right, s up</text>
+</svg>

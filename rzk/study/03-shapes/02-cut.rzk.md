@@ -25,6 +25,8 @@ Which endpoint of f must agree with which endpoint of g?
 Use σ itself on the smaller domain. The type checks all three edges,
 including the diagonal from [worksheet 3.1](01-square.rzk.md).
 
+![The lower triangle has vertices a, b and d. Its diagonal is the third edge.](figures/3.2.1-lower.svg)
+
 ```rzk
 #def lower (A : U) (σ : Square → A)
   : triangle A (σ (0₂ , 0₂)) (σ (1₂ , 0₂)) (σ (1₂ , 1₂))
@@ -35,6 +37,8 @@ including the diagonal from [worksheet 3.1](01-square.rzk.md).
 ## 3.2.2. The upper triangle
 Keep the same parameter domain Δ². This time its corner (1, 0) must
 land at c. Find a change of coordinates that fixes the diagonal.
+
+![Send the corner (1, 0) of the parameter triangle to c while keeping both ends of the diagonal fixed.](figures/3.2.2-upper.svg)
 
 ```rzk
 #def upper (A : U) (σ : Square → A)

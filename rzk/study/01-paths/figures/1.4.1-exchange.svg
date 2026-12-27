@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="201" viewBox="0 0 760 201" font-family="DejaVu Sans, sans-serif">
+<title>Track each coordinate through two successive exchanges.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
+<rect width="760" height="201" fill="#101b31" rx="16"/>
+<text x="95" y="55.6" fill="#5eead4" font-size="23" text-anchor="middle">x</text>
+<text x="665" y="55.6" fill="#5eead4" font-size="23" text-anchor="middle">x</text>
+<path d="M130 48 L350 133" fill="none" stroke="#101b31" stroke-width="11"/>
+<path d="M130 48 L350 133" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M410 48 L630 133" fill="none" stroke="#101b31" stroke-width="11"/>
+<path d="M410 48 L630 133" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="380" y="140.6" fill="#5eead4" font-size="23" text-anchor="middle">x</text>
+<text x="95" y="140.6" fill="#c4abff" font-size="23" text-anchor="middle">y</text>
+<text x="665" y="140.6" fill="#c4abff" font-size="23" text-anchor="middle">y</text>
+<path d="M130 133 L350 48" fill="none" stroke="#101b31" stroke-width="11"/>
+<path d="M130 133 L350 48" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M410 133 L630 48" fill="none" stroke="#101b31" stroke-width="11"/>
+<path d="M410 133 L630 48" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="380" y="55.6" fill="#c4abff" font-size="23" text-anchor="middle">y</text>
+<text x="240" y="181.3" fill="#aec2db" font-size="19" text-anchor="middle">swap</text>
+<text x="520" y="181.3" fill="#aec2db" font-size="19" text-anchor="middle">swap</text>
+</svg>

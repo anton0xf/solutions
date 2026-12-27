@@ -11,6 +11,8 @@ The same argument works for G × G with any group G. We take the usual
 product laws as an input L to focus on the symmetry. Multiplication,
 the unit and inverses are fixed componentwise.
 
+![Track each coordinate through two successive exchanges.](figures/1.4.1-exchange.svg)
+
 ```rzk
 #lang rzk-1
 
@@ -46,6 +48,8 @@ Use the coordinate exchange as both maps. Which earlier proof can you
 use twice? Would this work for two different factors without changing
 the target group?
 
+![The two orders of swapping and multiplying give the same pair.](figures/1.4.2-automorphism.svg)
+
 ```rzk
 #def exchange (G : Group) (L : ProductLaws G)
   : Iso (double-group G L) (double-group G L) := ?exchange
@@ -58,6 +62,8 @@ It supplies a path and a computation rule saying that reading the path
 recovers the chosen forward map pointwise. A bare path would be useless
 here because reflexivity is always available. We do not prove this
 principle or assume it globally.
+
+![The witness relates a loop of groups to the chosen coordinate exchange.](figures/1.4.3-realization.svg)
 
 ```rzk
 #def Realize (G H : Group) (f : Iso G H) : U :=
@@ -74,6 +80,8 @@ principle or assume it globally.
 Read the first coordinate of the image of (x, y). For reflexivity this
 returns x. For the swap it returns y. Use the computation rule in w
 for the second claim. As in 1.2, E stands for any desired conclusion.
+
+![Watching only the first coordinate distinguishes the two actions when x and y differ.](figures/1.4.4-watch.svg)
 
 ```rzk
 #def watch (G : Group) (L : ProductLaws G) (x y : carrier G)

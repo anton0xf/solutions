@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="255" viewBox="0 0 760 255" font-family="DejaVu Sans, sans-serif">
+<title>The two closed triangles cover the square and overlap along their entire diagonal.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="255" fill="#101b31" rx="16"/>
+<polygon points="78,218 260,218 260,36" fill="#184549"/>
+<polygon points="78,218 78,36 260,36" fill="#392f5b"/>
+<path d="M83 218 H253" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M260 213 V43" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M78 213 V43" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M83 36 H253" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M83 213 L254 42" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<circle cx="78" cy="218" r="4" fill="#f1f5ff"/>
+<text x="58" y="224.6" fill="#f1f5ff" font-size="20" text-anchor="middle">a</text>
+<circle cx="260" cy="218" r="4" fill="#f1f5ff"/>
+<text x="280" y="224.6" fill="#f1f5ff" font-size="20" text-anchor="middle">b</text>
+<circle cx="78" cy="36" r="4" fill="#f1f5ff"/>
+<text x="58" y="42.6" fill="#f1f5ff" font-size="20" text-anchor="middle">c</text>
+<circle cx="260" cy="36" r="4" fill="#f1f5ff"/>
+<text x="280" y="42.6" fill="#f1f5ff" font-size="20" text-anchor="middle">d</text>
+<text x="122" y="89.6" fill="#c4abff" font-size="23" text-anchor="middle">H</text>
+<text x="218" y="182.6" fill="#5eead4" font-size="23" text-anchor="middle">L</text>
+<path d="M357 60 h40" fill="none" stroke="#c4abff" stroke-width="4"/>
+<text x="558" y="66.9" fill="#f1f5ff" font-size="21" text-anchor="middle">t ≤ s</text>
+<path d="M357 126 h40" fill="none" stroke="#ffc36b" stroke-width="4"/>
+<text x="558" y="132.9" fill="#f1f5ff" font-size="21" text-anchor="middle">t = s</text>
+<path d="M357 192 h40" fill="none" stroke="#5eead4" stroke-width="4"/>
+<text x="558" y="198.9" fill="#f1f5ff" font-size="21" text-anchor="middle">s ≤ t</text>
+</svg>

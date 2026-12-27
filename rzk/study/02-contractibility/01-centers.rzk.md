@@ -17,6 +17,8 @@ If both x and y are connected to c, we can travel from x to y through c.
 Which leg needs reversing? Use reverse-path and join-path from 1.1.
 Keep this particular route for the next worksheet.
 
+![A contraction points out from the center c to both endpoints.](figures/2.1.1-center.svg)
+
 ```rzk
 #def via-center (A : U) (C : Contractible A) (x y : A)
   : x = y := ?viaCenter
@@ -26,6 +28,8 @@ Keep this particular route for the next worksheet.
 Fix x. A trip records both its destination y and the path taken.
 Use the stationary trip as the center. For the contraction, first
 treat y and p separately so that path induction applies directly.
+
+![Each trip remembers its own endpoint and a path to that endpoint.](figures/2.1.2-trips.svg)
 
 ```rzk
 #def Trip (A : U) (x : A) : U := Σ (y : A) , (x = y)
@@ -40,6 +44,8 @@ treat y and p separately so that path induction applies directly.
 Specialize contract-trip to the generating loop from 1.2. What stops you
 from applying map-path to the second projection to get refl = turn?
 Write down the type of the second projection for an arbitrary trip.
+
+![The stationary trip and a full turn are compared in Trip, where the endpoint may vary.](figures/2.1.3-circle.svg)
 
 ```rzk
 #def round-trip

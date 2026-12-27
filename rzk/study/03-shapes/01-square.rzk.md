@@ -38,6 +38,8 @@ fixed. The two boundary clauses let Rzk check the orientation for us.
 Read each target type before filling the hole. Which coordinate stays fixed?
 Try swapping the coordinates in one answer. Which endpoint fails first?
 
+![Both routes go from a at bottom left to d at top right. Neither reverses an edge.](figures/3.1.1-routes.svg)
+
 ```rzk
 #def right (A : U) (σ : Square → A)
   : edge A (σ (1₂ , 0₂)) (σ (1₂ , 1₂))
@@ -54,6 +56,8 @@ Try swapping the coordinates in one answer. Which endpoint fails first?
 
 ## 3.1.2. Find a common diagonal
 Go directly from a to d. Can you do this without a case split?
+
+![The common diagonal runs from the origin to the opposite corner.](figures/3.1.2-diagonal.svg)
 
 ```rzk
 #def diagonal (A : U) (σ : Square → A)

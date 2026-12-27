@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="272" viewBox="0 0 760 272" font-family="DejaVu Sans, sans-serif">
+<title>Send the corner (1, 0) of the parameter triangle to c while keeping both ends of the diagonal fixed.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker><marker id="maec2db" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#aec2db"/></marker></defs>
+<rect width="760" height="272" fill="#101b31" rx="16"/>
+<polygon points="88,209 258,209 258,39" fill="#184549"/>
+<path d="M93 209 H251" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M258 204 V46" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M88 204 V46" fill="none" stroke="#506581" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M93 39 H251" fill="none" stroke="#506581" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M93 204 L252 45" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<circle cx="88" cy="209" r="4" fill="#f1f5ff"/>
+<text x="51" y="215.6" fill="#f1f5ff" font-size="20" text-anchor="middle">(0, 0)</text>
+<circle cx="258" cy="209" r="4" fill="#f1f5ff"/>
+<text x="295" y="215.6" fill="#f1f5ff" font-size="20" text-anchor="middle">(1, 0)</text>
+<circle cx="88" cy="39" r="4" fill="#f1f5ff"/>
+<text x="68" y="45.6" fill="#f1f5ff" font-size="20" text-anchor="middle"></text>
+<circle cx="258" cy="39" r="4" fill="#f1f5ff"/>
+<text x="295" y="45.6" fill="#f1f5ff" font-size="20" text-anchor="middle">(1, 1)</text>
+<polygon points="502,209 502,39 672,39" fill="#392f5b"/>
+<path d="M507 209 H665" fill="none" stroke="#506581" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M672 204 V46" fill="none" stroke="#506581" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M502 204 V46" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M507 39 H665" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<path d="M507 204 L666 45" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<circle cx="502" cy="209" r="4" fill="#f1f5ff"/>
+<text x="482" y="215.6" fill="#f1f5ff" font-size="20" text-anchor="middle">a</text>
+<circle cx="672" cy="209" r="4" fill="#f1f5ff"/>
+<text x="692" y="215.6" fill="#f1f5ff" font-size="20" text-anchor="middle">b</text>
+<circle cx="502" cy="39" r="4" fill="#f1f5ff"/>
+<text x="482" y="45.6" fill="#f1f5ff" font-size="20" text-anchor="middle">c</text>
+<circle cx="672" cy="39" r="4" fill="#f1f5ff"/>
+<text x="692" y="45.6" fill="#f1f5ff" font-size="20" text-anchor="middle">d</text>
+<path d="M313 122 L448 122" fill="none" stroke="#aec2db" stroke-width="3" marker-end="url(#maec2db)"/>
+<text x="380" y="102.2" fill="#ffc36b" font-size="25" text-anchor="middle">?</text>
+<text x="174" y="249.9" fill="#aec2db" font-size="18" text-anchor="middle">parameter domain</text>
+<text x="587" y="249.9" fill="#aec2db" font-size="18" text-anchor="middle">image in the square</text>
+</svg>

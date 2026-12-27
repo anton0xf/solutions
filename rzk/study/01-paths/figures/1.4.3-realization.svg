@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="206" viewBox="0 0 760 206" font-family="DejaVu Sans, sans-serif">
+<title>The witness relates a loop of groups to the chosen coordinate exchange.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="206" fill="#101b31" rx="16"/>
+<path d="M187 124 C30 5 390 5 231 124" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="210" y="158.6" fill="#f1f5ff" font-size="23" text-anchor="middle">G × G</text>
+<text x="210" y="25.6" fill="#5eead4" font-size="20" text-anchor="middle">p</text>
+<path d="M312 103 L450 103" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="380" y="82.3" fill="#ffc36b" font-size="19" text-anchor="middle">path-iso</text>
+<text x="589" y="84.6" fill="#f1f5ff" font-size="23" text-anchor="middle">(x, y)</text>
+<path d="M589 101 L589 139" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="647" y="125.3" fill="#c4abff" font-size="19" text-anchor="middle">swap</text>
+<text x="589" y="172.6" fill="#f1f5ff" font-size="23" text-anchor="middle">(y, x)</text>
+</svg>

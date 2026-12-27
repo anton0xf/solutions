@@ -10,6 +10,8 @@ Take two triangles with a common diagonal h. At a point (t, t), compute
 what each triangle returns using its boundary clauses. Do you need a
 path between the two triangles?
 
+![At any point on the diagonal, the two boundary clauses give the same value of h.](figures/3.3.1-overlap.svg)
+
 ```rzk
 #lang rzk-1
 
@@ -28,6 +30,8 @@ On the other half, remember how you placed the upper triangle in
 [worksheet 3.2](02-cut.rzk.md). Why is the overlap harmless even though
 both inequalities hold there?
 
+![The two closed triangles cover the square and overlap along their entire diagonal.](figures/3.3.2-cover.svg)
+
 ```rzk
 #def glue (A : U) (a b c d : A)
   (f : edge A a b) (g : edge A b d)
@@ -40,7 +44,7 @@ both inequalities hold there?
 ```
 
 <details>
-<summary>Hint for 3.2</summary>
+<summary>Hint for 3.3.2</summary>
 
 Use a lambda with a pair pattern and a two-branch <code>recOR</code>.
 Rzk checks agreement on the overlap by computation. Would a separate
