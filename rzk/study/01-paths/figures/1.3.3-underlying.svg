@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="207" viewBox="0 0 760 207" font-family="DejaVu Sans, sans-serif">
+<title>A path between groups induces a map between their carriers.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="207" fill="#101b31" rx="16"/>
+<text x="155" y="60.6" fill="#f1f5ff" font-size="23" text-anchor="middle">G</text>
+<text x="605" y="60.6" fill="#f1f5ff" font-size="23" text-anchor="middle">H</text>
+<path d="M188 53 L572 53" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="380.0" y="37.6" fill="#5eead4" font-size="20" text-anchor="middle">p</text>
+<text x="155" y="173.6" fill="#f1f5ff" font-size="23" text-anchor="middle">carrier G</text>
+<text x="605" y="173.6" fill="#f1f5ff" font-size="23" text-anchor="middle">carrier H</text>
+<path d="M239 166 L521 166" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="380.0" y="150.6" fill="#c4abff" font-size="20" text-anchor="middle">forward map</text>
+<path d="M155 78 L155 139" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<path d="M605 78 L605 139" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="380" y="106.9" fill="#aec2db" font-size="18" text-anchor="middle">read the underlying map</text>
+</svg>

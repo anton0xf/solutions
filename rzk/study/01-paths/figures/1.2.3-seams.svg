@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" font-family="DejaVu Sans, sans-serif">
+<title>Two possible wirings over one trip around the circle, drawn with the ring cut at north.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
+<rect width="760" height="220" fill="#101b31" rx="16"/>
+<text x="190" y="35.9" fill="#f1f5ff" font-size="21" text-anchor="middle">Straight seam</text>
+<text x="58" y="90.6" fill="#f1f5ff" font-size="23" text-anchor="middle">off</text>
+<text x="322" y="90.6" fill="#f1f5ff" font-size="23" text-anchor="middle">off</text>
+<path d="M92 83 C180 83 200 83 285 83" fill="none" stroke="#101b31" stroke-width="10"/>
+<path d="M92 83 C180 83 200 83 285 83" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="58" y="155.6" fill="#f1f5ff" font-size="23" text-anchor="middle">on</text>
+<text x="322" y="155.6" fill="#f1f5ff" font-size="23" text-anchor="middle">on</text>
+<path d="M92 148 C180 148 200 148 285 148" fill="none" stroke="#101b31" stroke-width="10"/>
+<path d="M92 148 C180 148 200 148 285 148" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="190" y="200.9" fill="#aec2db" font-size="18" text-anchor="middle">north → one turn → north</text>
+<text x="570" y="35.9" fill="#f1f5ff" font-size="21" text-anchor="middle">Crossed seam</text>
+<text x="438" y="90.6" fill="#f1f5ff" font-size="23" text-anchor="middle">off</text>
+<text x="702" y="90.6" fill="#f1f5ff" font-size="23" text-anchor="middle">off</text>
+<path d="M472 83 C560 83 580 148 665 148" fill="none" stroke="#101b31" stroke-width="10"/>
+<path d="M472 83 C560 83 580 148 665 148" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="438" y="155.6" fill="#f1f5ff" font-size="23" text-anchor="middle">on</text>
+<text x="702" y="155.6" fill="#f1f5ff" font-size="23" text-anchor="middle">on</text>
+<path d="M472 148 C560 148 580 83 665 83" fill="none" stroke="#101b31" stroke-width="10"/>
+<path d="M472 148 C560 148 580 83 665 83" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="570" y="200.9" fill="#aec2db" font-size="18" text-anchor="middle">north → one turn → north</text>
+<path d="M380 20V205" fill="none" stroke="#506581" stroke-width="3"/>
+</svg>

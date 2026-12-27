@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family="DejaVu Sans, sans-serif">
+<title>The group is a nested dependent pair whose later fields use earlier ones.</title>
+<defs></defs>
+<rect width="760" height="200" fill="#101b31" rx="16"/>
+<rect x="16" y="36" width="140" height="95" rx="12" fill="#203453"/>
+<text x="86" y="72.6" fill="#5eead4" font-size="23" text-anchor="middle">A</text>
+<text x="86" y="109.3" fill="#aec2db" font-size="19" text-anchor="middle">carrier</text>
+<text x="156" y="25.6" fill="#aec2db" font-size="23" text-anchor="middle"></text>
+<rect x="162" y="36" width="140" height="95" rx="12" fill="#203453"/>
+<text x="232" y="72.6" fill="#5eead4" font-size="23" text-anchor="middle">m</text>
+<text x="232" y="109.3" fill="#aec2db" font-size="19" text-anchor="middle">product</text>
+<text x="302" y="25.6" fill="#aec2db" font-size="23" text-anchor="middle"></text>
+<rect x="308" y="36" width="140" height="95" rx="12" fill="#203453"/>
+<text x="378" y="72.6" fill="#5eead4" font-size="23" text-anchor="middle">e</text>
+<text x="378" y="109.3" fill="#aec2db" font-size="19" text-anchor="middle">unit</text>
+<text x="448" y="25.6" fill="#aec2db" font-size="23" text-anchor="middle"></text>
+<rect x="454" y="36" width="140" height="95" rx="12" fill="#203453"/>
+<text x="524" y="72.6" fill="#5eead4" font-size="23" text-anchor="middle">i</text>
+<text x="524" y="109.3" fill="#aec2db" font-size="19" text-anchor="middle">inverse</text>
+<text x="594" y="25.6" fill="#aec2db" font-size="23" text-anchor="middle"></text>
+<rect x="600" y="36" width="140" height="95" rx="12" fill="#203453"/>
+<text x="670" y="72.6" fill="#5eead4" font-size="23" text-anchor="middle">L</text>
+<text x="670" y="109.3" fill="#aec2db" font-size="19" text-anchor="middle">laws</text>
+<text x="380" y="175.6" fill="#ffc36b" font-size="23" text-anchor="middle">G = (A, (m, (e, (i, L))))</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="219" viewBox="0 0 760 219" font-family="DejaVu Sans, sans-serif">
+<title>An isomorphism preserves multiplication. Compare both routes from G × G to H.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="219" fill="#101b31" rx="16"/>
+<text x="155" y="59.6" fill="#f1f5ff" font-size="23" text-anchor="middle">G × G</text>
+<text x="605" y="59.6" fill="#f1f5ff" font-size="23" text-anchor="middle">G</text>
+<path d="M207 52 L572 52" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="389.5" y="36.6" fill="#5eead4" font-size="20" text-anchor="middle">multiply in G</text>
+<text x="155" y="185.6" fill="#f1f5ff" font-size="23" text-anchor="middle">H × H</text>
+<text x="605" y="185.6" fill="#f1f5ff" font-size="23" text-anchor="middle">H</text>
+<path d="M207 178 L572 178" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="389.5" y="162.6" fill="#c4abff" font-size="20" text-anchor="middle">multiply in H</text>
+<path d="M155 77 L155 151" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="235" y="119.3" fill="#ffc36b" font-size="19" text-anchor="middle">f × f</text>
+<path d="M605 77 L605 151" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="525" y="119.3" fill="#ffc36b" font-size="19" text-anchor="middle">f</text>
+</svg>

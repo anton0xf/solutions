@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="187" viewBox="0 0 760 187" font-family="DejaVu Sans, sans-serif">
+<title>The stationary step can occur before or after p.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="187" fill="#101b31" rx="16"/>
+<text x="120" y="62.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="380" y="62.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="640" y="62.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y</text>
+<path d="M153 55 L347 55" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="250.0" y="39.6" fill="#ffc36b" font-size="20" text-anchor="middle">refl</text>
+<path d="M413 55 L607 55" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="510.0" y="39.6" fill="#5eead4" font-size="20" text-anchor="middle">p</text>
+<text x="120" y="150.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="380" y="150.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y</text>
+<text x="640" y="150.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y</text>
+<path d="M153 143 L347 143" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="250.0" y="127.6" fill="#5eead4" font-size="20" text-anchor="middle">p</text>
+<path d="M413 143 L607 143" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="510.0" y="127.6" fill="#ffc36b" font-size="20" text-anchor="middle">refl</text>
+</svg>

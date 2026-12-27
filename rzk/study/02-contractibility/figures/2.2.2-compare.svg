@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="216" viewBox="0 0 760 216" font-family="DejaVu Sans, sans-serif">
+<title>Compare the chosen route through c with an arbitrary path p from x to y.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
+<rect width="760" height="216" fill="#101b31" rx="16"/>
+<text x="90" y="152.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="670" y="152.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y</text>
+<text x="380" y="38.6" fill="#ffc36b" font-size="23" text-anchor="middle">c</text>
+<path d="M117 134 L355 41" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M405 41 L643 134" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M118 146 Q380 221 642 146" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="380" y="162.6" fill="#c4abff" font-size="23" text-anchor="middle">p</text>
+<text x="380" y="106.9" fill="#aec2db" font-size="18" text-anchor="middle">compare</text>
+</svg>

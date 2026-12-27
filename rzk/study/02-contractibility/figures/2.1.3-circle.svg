@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="226" viewBox="0 0 760 226" font-family="DejaVu Sans, sans-serif">
+<title>The stationary trip and a full turn are compared in Trip, where the endpoint may vary.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker></defs>
+<rect width="760" height="226" fill="#101b31" rx="16"/>
+<circle cx="174" cy="101" r="61" fill="none" stroke="#506581" stroke-width="3"/>
+<circle cx="174" cy="40" r="6" fill="#ffc36b"/>
+<text x="174" y="201.6" fill="#f1f5ff" font-size="23" text-anchor="middle">(north, refl)</text>
+<circle cx="586" cy="101" r="61" fill="none" stroke="#506581" stroke-width="3"/>
+<circle cx="586" cy="40" r="6" fill="#ffc36b"/>
+<text x="586" y="201.6" fill="#f1f5ff" font-size="23" text-anchor="middle">(north, turn)</text>
+<path d="M599 41 A61 61 0 1 1 573 41" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="174" y="106.6" fill="#ffc36b" font-size="20" text-anchor="middle">stay</text>
+<text x="586" y="106.6" fill="#5eead4" font-size="20" text-anchor="middle">turn</text>
+<path d="M270 100 H490" fill="none" stroke="#c4abff" stroke-width="3" stroke-dasharray="7 7"/>
+<text x="380" y="81.6" fill="#c4abff" font-size="20" text-anchor="middle">in Trip</text>
+</svg>

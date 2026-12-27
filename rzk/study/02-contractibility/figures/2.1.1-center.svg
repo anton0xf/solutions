@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="196" viewBox="0 0 760 196" font-family="DejaVu Sans, sans-serif">
+<title>A contraction points out from the center c to both endpoints.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
+<rect width="760" height="196" fill="#101b31" rx="16"/>
+<text x="380" y="40.6" fill="#ffc36b" font-size="23" text-anchor="middle">c</text>
+<text x="110" y="164.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="650" y="164.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y</text>
+<path d="M352 46 L135 142" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="243.5" y="72.3" fill="#5eead4" font-size="19" text-anchor="middle">to x</text>
+<path d="M408 46 L625 142" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="516.5" y="72.3" fill="#5eead4" font-size="19" text-anchor="middle">to y</text>
+<path d="M141 157 H619" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)" stroke-dasharray="7 7"/>
+<text x="380" y="140.3" fill="#c4abff" font-size="19" text-anchor="middle">desired path</text>
+</svg>

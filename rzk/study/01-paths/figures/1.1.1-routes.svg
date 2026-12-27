@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="194" viewBox="0 0 760 194" font-family="DejaVu Sans, sans-serif">
+<title>Follow p and q from x to z. How could you travel back?</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="194" fill="#101b31" rx="16"/>
+<text x="120" y="96.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="380" y="96.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y</text>
+<text x="640" y="96.6" fill="#f1f5ff" font-size="23" text-anchor="middle">z</text>
+<path d="M153 89 L347 89" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="250.0" y="73.6" fill="#5eead4" font-size="20" text-anchor="middle">p</text>
+<path d="M413 89 L607 89" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="510.0" y="73.6" fill="#c4abff" font-size="20" text-anchor="middle">q</text>
+<path d="M610 115 Q380 215 150 115" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<text x="380" y="139.3" fill="#ffc36b" font-size="19" text-anchor="middle">return to x</text>
+</svg>

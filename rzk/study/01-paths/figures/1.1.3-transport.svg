@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210" font-family="DejaVu Sans, sans-serif">
+<title>Transport along p carries a value from the fiber P(x) to P(y).</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
+<rect width="760" height="210" fill="#101b31" rx="16"/>
+<rect x="52" y="22" width="176" height="93" rx="12" fill="#203453"/>
+<text x="140" y="51.3" fill="#aec2db" font-size="19" text-anchor="middle">P(x)</text>
+<text x="140" y="90.6" fill="#f1f5ff" font-size="23" text-anchor="middle">u</text>
+<path d="M140 115 V153" fill="none" stroke="#506581" stroke-width="3"/>
+<rect x="532" y="22" width="176" height="93" rx="12" fill="#203453"/>
+<text x="620" y="51.3" fill="#aec2db" font-size="19" text-anchor="middle">P(y)</text>
+<text x="620" y="90.6" fill="#f1f5ff" font-size="23" text-anchor="middle">?</text>
+<path d="M620 115 V153" fill="none" stroke="#506581" stroke-width="3"/>
+<text x="140" y="186.6" fill="#f1f5ff" font-size="23" text-anchor="middle">x</text>
+<text x="620" y="186.6" fill="#f1f5ff" font-size="23" text-anchor="middle">y</text>
+<path d="M171 179 L589 179" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<text x="380" y="164.6" fill="#5eead4" font-size="23" text-anchor="middle">p</text>
+<path d="M238 81 L522 81" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
+<text x="380" y="61.6" fill="#c4abff" font-size="23" text-anchor="middle">transport</text>
+</svg>

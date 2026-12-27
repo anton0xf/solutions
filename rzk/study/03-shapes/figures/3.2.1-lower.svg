@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="255" viewBox="0 0 760 255" font-family="DejaVu Sans, sans-serif">
+<title>The lower triangle has vertices a, b and d. Its diagonal is the third edge.</title>
+<defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mffc36b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffc36b"/></marker></defs>
+<rect width="760" height="255" fill="#101b31" rx="16"/>
+<polygon points="70,218 252,218 252,36" fill="#184549"/>
+<path d="M75 218 H245" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M252 213 V43" fill="none" stroke="#5eead4" stroke-width="3" marker-end="url(#m5eead4)"/>
+<path d="M70 213 V43" fill="none" stroke="#506581" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M75 36 H245" fill="none" stroke="#506581" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M75 213 L246 42" fill="none" stroke="#ffc36b" stroke-width="3" marker-end="url(#mffc36b)"/>
+<circle cx="70" cy="218" r="4" fill="#f1f5ff"/>
+<text x="50" y="224.6" fill="#f1f5ff" font-size="20" text-anchor="middle">a</text>
+<circle cx="252" cy="218" r="4" fill="#f1f5ff"/>
+<text x="272" y="224.6" fill="#f1f5ff" font-size="20" text-anchor="middle">b</text>
+<circle cx="70" cy="36" r="4" fill="#f1f5ff"/>
+<text x="50" y="42.6" fill="#f1f5ff" font-size="20" text-anchor="middle">c</text>
+<circle cx="252" cy="36" r="4" fill="#f1f5ff"/>
+<text x="272" y="42.6" fill="#f1f5ff" font-size="20" text-anchor="middle">d</text>
+<text x="206" y="178.6" fill="#5eead4" font-size="23" text-anchor="middle">L</text>
+<path d="M357 66 h40" fill="none" stroke="#5eead4" stroke-width="4"/>
+<text x="558" y="72.9" fill="#f1f5ff" font-size="21" text-anchor="middle">a → b → d</text>
+<path d="M357 122 h40" fill="none" stroke="#ffc36b" stroke-width="4"/>
+<text x="558" y="128.9" fill="#f1f5ff" font-size="21" text-anchor="middle">a → d</text>
+<text x="550" y="193.6" fill="#5eead4" font-size="26" text-anchor="middle">s ≤ t</text>
+</svg>
