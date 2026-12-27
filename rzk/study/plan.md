@@ -8,7 +8,7 @@ Start with [1.1](#paths). Follow **1.1–1.4 → 3.1–3.3**, then return
 to chapter 2 before chapter 4. Chapter 2 explains uniqueness of composition,
 which we can postpone while working with shapes.
 
-Each chapter has a folder. Files are numbered within their chapter. For example, exercise
+Only chapters with worksheets have folders. For example, exercise
 1.4.2 is in `01-paths/04-swap.rzk.md`. The [project file](rzk.yaml) loads these
 worksheets in study order independently of the parent project.
 
@@ -74,11 +74,7 @@ you eliminate first. Which unit law now holds by computation? Prove both
 unit laws and associativity. Define the action of a function on paths
 and transport in a family. Derive naturality of a homotopy.
 
-<a id="chapter-2"></a>
-
 ### 2. Contractibility · HoTT §§3.3, 3.11 and 4.2
-[Browse 02-contractibility](02-contractibility/)
-
 Contract the type of pairs (y, p) with p a path from a fixed x to y.
 Prove that paths between any two points of a contractible type form a
 contractible type. Compare uniqueness of a candidate with contractibility
@@ -114,11 +110,7 @@ of the pair consisting of the candidate and its witness.
 triangles from a single arrow. Describe a tetrahedron by coordinate
 inequalities, then omit one face at a time to obtain its four horns.
 
-<a id="chapter-4"></a>
-
 ### 4. [Segal types](https://rzk-lang.github.io/sHoTT/simplicial-hott/05-segal-types.rzk/) · §5
-[Browse 04-segal-types](04-segal-types/)
-
 Fix two consecutive arrows. Let the third edge and the triangle filling
 vary together. Assuming this type of pairs is contractible, extract a
 composite and compare it with any candidate. Apply this twice to the
@@ -126,21 +118,13 @@ cut square to equate the two composites. Derive the unit laws from the
 degenerate triangles, then tackle associativity. Compare with an ordinary
 category when all hom-types are sets.
 
-<a id="chapter-5"></a>
-
 ### 5. [Functors and transformations](https://rzk-lang.github.io/sHoTT/simplicial-hott/06-2cat-of-segal-types.rzk/) · §6
-[Browse 05-functors](05-functors/)
-
 Map arrows and triangles along a function. Prove preservation of identities
 and composition, tracking which steps need the Segal condition. Given an
 arrow α from F to G in the function type and an arrow f in the domain,
 inspect the square (t, s) ↦ α(s)(f(t)). Identify its edges and apply **4**.
 
-<a id="chapter-6"></a>
-
 ### 6. [Families and Yoneda](https://rzk-lang.github.io/sHoTT/simplicial-hott/08-covariant.rzk/) · §§7–9
-[Browse 06-yoneda](06-yoneda/)
-
 Fix the starting point of a lift to get covariant action. Fix its endpoint
 to get contravariant action. Show that Hom(−, a) has the latter structure.
 For a fiberwise map, compare the image of a lift with the chosen lift
