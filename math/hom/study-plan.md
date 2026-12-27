@@ -21,18 +21,21 @@
 
 | Этап | Материалы | Главная задача |
 | :--- | :--- | :--- |
-| **1. Визуальная интуиция** (1–2 вечера) | Фильм *Dimensions* (главы 7–8) + статьи Tai-Danae Bradley | Увидеть расслоения, базу, слои и поднятие путей геометрически до формальных определений. |
+| **1. Визуальная интуиция** | [Unwinding Spaces](https://theaxiomacademy.org/learn/algtop-intro-unwinding-spaces) и [лекция Тараса Панова](https://teach-in.ru/lecture/2022-04-11-Panov) | Проследить за поднятием петли и сравнить накрытия с двумя и бесконечным числом листов. |
 | **2. Основы HoTT** (1 неделя) | Лекции Дэна Ликаты + *The HoTT Book* (гл. 1, 2, 4) | Понять, как типы становятся пространствами, равенство — путями, а зависимые типы — расслоениями. |
-| **3. Практика в коде** (1–2 недели) | *HoTTEST Summer School 2022* и *CQTS/introduction-to-cubical* (или *Coq-HoTT*) | Самостоятельно построить $S^1$, лист Мёбиуса, двулистное накрытие и доказать $\pi_1(S^1) \simeq \mathbb{Z}$. |
+| **3. Практика в коде** | [The HoTT Game](https://thehottgameguide.readthedocs.io/en/latest/) на Cubical Agda параллельно с [курсом Rzk](../../rzk/study/plan.md) | Построить двулистное накрытие и перейти от чётности числа оборотов к целому числу. |
 | **4. Категориальная семантика** (опционально) | Барт Якобс, Эмили Риль | Связать зависимые типы с расслоениями Гротендика и $\infty$-группоидами. |
 
 ---
 
 ## 3. Этап 1: Топологическая интуиция расслоений и гомотопий
 
-* **Видео: Фильм *Dimensions: A Walk Through Mathematics* (главы 7 и 8 — «Расслоение Хопфа» / *Fibration*)**
-  * *Где искать:* Официальный сайт проекта *Dimensions* (`http://dimensions-math.org`) или YouTube по запросу `Dimensions 7 8 расслоение Хопфа`.
-  * *Зачем смотреть:* Лучшая 3D-визуализация того, как окружности-слои укладываются над сферой-базой в единое тотальное пространство без самопересечений. Есть русская озвучка.
+1. [Unwinding Spaces](https://theaxiomacademy.org/learn/algtop-intro-unwinding-spaces). Проведи мышкой один оборот по окружности, затем ещё один и один в обратную сторону. Сравни начальную и конечную высоту на винтовой линии. Что можно узнать о пути, если различать только чётные и нечётные этажи?
+2. [Тарас Панов, «Геометрия и топология», лекция 16](https://teach-in.ru/lecture/2022-04-11-Panov). Начни с определения накрытия (52:48) и примеров (57:54). К свойству поднятия путей (1:16:40) вернись после первого знакомства с `transport`. Почему для однозначного поднятия нужно выбрать начальную точку?
+3. [The HoTT Game, Working with the Circle](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-0.html), часть 1. На рисунке с двумя листами проследи, куда попадает `true` после одного оборота. Сравни с [упражнением 1.2 в Rzk](../../rzk/study/01-paths/02-loops.rzk.md). В обоих случаях достаточно различить один оборот и неподвижную петлю.
+
+**Дополнительно**
+
 * **Видео: [Канал 3Blue1Brown на YouTube](https://youtube.com)**
   * *Что смотреть:* Выпуски про *Winding numbers* (индекс намотки) и *Group theory & Topology* (вводные видео о петлях, накрытиях и топологических инвариантах).
 * **Блог с визуальными разборами: [Math3ma (Tai-Danae Bradley)](https://math3ma.com)**
@@ -43,35 +46,34 @@
 ## 4. Этап 2: Теория — от MLTT к унивалентности и расслоениям
 
 * **Лекции и материалы Дэна Ликаты:**
-  * [Страница публикаций и докладов Дэна Ликаты](https://wesleyan.edu) и [архив постов на блоге HoTT](https://homotopytypetheory.org).
-  * *Что смотреть/читать:* Слайды [A Functional Programmer's Guide to Homotopy Type Theory (Dan Licata, ICFP)](https://wesleyan.edu), а также видеозаписи его лекций по HoTT с летней школы **OPLSS** (искать на YouTube по запросу `Dan Licata Homotopy Type Theory OPLSS`). Идеально ложатся на знание *Software Foundations*: разбирается равенство как пути, `transport` как поднятие путей в расслоении, унивалентность и окружность $S^1$.
-* **Основной учебник: [Homotopy Type Theory: Univalent Foundations of Mathematics (The HoTT Book)](https://homotopytypetheory.org)**
-  * Для уверенного старта достаточно прочитать три главы:
+  * [Страница публикаций и докладов Дэна Ликаты](https://dlicata.wescreates.wesleyan.edu/pubs.html) и [архив постов на блоге HoTT](https://homotopytypetheory.org).
+  * *Что смотреть/читать:* Слайды [A Functional Programmer's Guide to Homotopy Type Theory (Dan Licata, ICFP)](https://dlicata.wescreates.wesleyan.edu/pubs/l16icfp/l16icfpslides.pdf), а также видеозаписи его лекций по HoTT с летней школы **OPLSS** (искать на YouTube по запросу `Dan Licata Homotopy Type Theory OPLSS`). Идеально ложатся на знание *Software Foundations*: разбирается равенство как пути, `transport` как поднятие путей в расслоении, унивалентность и окружность $S^1$.
+* **Основной учебник: [Homotopy Type Theory: Univalent Foundations of Mathematics (The HoTT Book)](https://homotopytypetheory.org/book/)**
+  * В The HoTT Book обращайся к главам по мере решения задач:
     * **Глава 1 (*Type Theory*):** обзор синтаксиса MLTT в нотации HoTT.
     * **Глава 2 (*Homotopy Type Theory*):** ключевая глава — формализация путей, `transport`, `ap` (`cong`), путей в $\Sigma$-типах и интерпретация зависимых типов как расслоений.
     * **Глава 4 (*Equivalences*):** почему наивные обратные функции ломаются на высших путях и зачем эквивалентность определяется через стягиваемость слоёв (`isContr (fiber f y)`).
-* **Альтернативный учебник с задачами: [Egbert Rijke — Introduction to Homotopy Type Theory (arXiv:2212.11082)](https://arxiv.org)**
+* **Альтернативный учебник с задачами: [Egbert Rijke — Introduction to Homotopy Type Theory (arXiv:2212.11082)](https://arxiv.org/abs/2212.11082)**
   * Более современное и педагогичное изложение материала с большим количеством упражнений после каждого раздела.
 
 ---
 
 ## 5. Этап 3: Интерактивная практика в пруф-ассистентах
 
-### Вариант 1. Cubical Agda (рекомендуется для геометрической и вычислительной интуиции)
-В кубической теории типов путь — это функция из абстрактного интервала `I → A`, а унивалентность и транспорт вычисляются напрямую (редуцируются до `refl`).
+### Вариант 1. Cubical Agda
+Начни с [The HoTT Game](https://thehottgameguide.readthedocs.io/en/latest/). Игру можно проходить параллельно с первыми двумя главами [плана Rzk](../../rzk/study/plan.md).
 
-* **Главный курс с воркшитами: [HoTTEST Summer School 2022](https://github.io)**
-  * **Видеолекции:** [Плейлист HoTTEST Summer School 2022 на YouTube](https://youtube.com) (трек теории от Пейдж Норт, Ульрика Бухгольца, Эмили Риль и Эгберта Рийке + трек практики от Мартина Эскардо, Дэна Ликаты и Андерса Мёртберга).
-  * **Интерактивные задания и решения:** Репозиторий [martinescardo/HoTTEST-Summer-School на GitHub](https://github.com) и [веб-версия заметок к лекциям](https://github.io).
-    * *Лекции 1–3 (Мартин Эскардо):* быстрый старт в Agda, $\Sigma$-типы и тип равенства.
-    * *Лекции 4–6 (Дэн Ликата):* высшие индуктивные типы (HIT), $S^1$, расслоения и вычисление $\pi_1(S^1) \simeq \mathbb{Z}$.
-    * *Лекции 7–9 (Андерс Мёртберг):* переход в Cubical Agda, работа с интервалом `I`, `Glue`-типами и вычислительной унивалентностью.
-* **Интерактивный учебник в коде: [CQTS/introduction-to-cubical на GitHub](https://github.com)**
-  * Курс Дэвида Джаза Майерса и Митчелла Райли в формате литературного кода (`.lagda.md`). Пошагово разбирает пути, квадраты и кубы через координаты интервала, $S^1$, тор, транспорт и принцип тождества структур (SIP).
-* **Официальная документация и библиотека:**
-  * [Документация Cubical Agda (ReadTheDocs)](https://readthedocs.io)
-  * [Стандартная кубическая библиотека agda/cubical на GitHub](https://github.com)
-  * Дополнительно на YouTube: видеотуториалы Андерса Мёртберга по запросу `Anders Mörtberg Cubical Agda tutorial` и репозиторий [mortberg/cubical-tutorial](https://github.com).
+| Когда | Задания в The HoTT Game | Что сравнить |
+| --- | --- | --- |
+| Rzk 1.1 | В разделе Trinitarianism пройди [Quest 4](https://thehottgameguide.readthedocs.io/en/latest/0-trinitarianism/quest-4.html) и [Quest 5](https://thehottgameguide.readthedocs.io/en/latest/0-trinitarianism/quest-5.html). К заданиям 0–3 обращайся по мере необходимости. | Как записываются обычные и зависимые пути? |
+| Rzk 1.2 | В разделе Fundamental Group of the Circle начни с [Quest 0](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-0.html), особенно части 2. | Как из перестановки получить путь между типами? В Rzk унивалентность передаётся параметром. В Cubical Agda проследи, как действует `flipPath`. |
+| После второй главы Rzk | Продолжи [Quest 1](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-1.html), затем пройди задания 2 и [3](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-3.html) того же раздела. | Замени два листа целыми числами. Как восстановить петлю по числу оборотов и доказать, что обе конструкции взаимно обратны? |
+
+**Для углубления после игры**
+
+* [HoTTEST Summer School 2022](https://martinescardo.github.io/HoTTEST-Summer-School/). В лекциях 4–6 Дэн Ликата разбирает высшие индуктивные типы, зависимую элиминацию и фундаментальную группу окружности. Попробуй решить задания школы без подсказок игры.
+* [CQTS, Introduction to Homotopy Type Theory in Cubical Agda](https://cqts.github.io/introduction-to-cubical/index.html). Во второй части учебника обратись к §2.6 об унивалентности, если интересно, как вычисляется перенос. В §2.8 разбираются множества и высшие типы.
+* [Стандартная библиотека Cubical Agda](https://github.com/agda/cubical). Сравни собственные определения с библиотечными.
 
 ### Вариант 2. Rocq / Coq (остаться в привычном окружении и тактиках)
 В классическом Rocq унивалентность и высшие индуктивные типы подключаются аксиоматически (транспорт вдоль `ua` не вычисляется сам по `refl`, а переписывается через леммы), зато не нужно изучать новый синтаксис.
