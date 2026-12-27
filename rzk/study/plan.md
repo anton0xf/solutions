@@ -4,9 +4,10 @@ between fibers respect the action of arrows when its type mentions no such
 law? Build up to this question by comparing the two routes around a square.
 
 ## Start here
-Start with [1.1](#paths). Follow **1.1–1.4 → 3.1–3.3**, then return
-to chapter 2 before chapter 4. Chapter 2 explains uniqueness of composition,
-which we can postpone while working with shapes.
+Work through [1. Paths](#paths) → [2. Contractibility](#centers) →
+[3. Shapes](#square). Chapter 2 explains what uniqueness means when
+a solution includes a witness. In chapter 3 we build the triangles
+that will serve as witnesses for composition.
 
 Only chapters with worksheets have folders. For example, exercise
 1.4.2 is in `01-paths/04-swap.rzk.md`. The [project file](rzk.yaml) loads these
@@ -19,13 +20,13 @@ cd rzk/study
 rzk typecheck --allow-holes
 ```
 
-Expect 29 named goals initially (21 in chapter 1 and eight in chapter 3).
+Expect 44 named goals initially (21 in chapter 1, 15 in chapter 2 and eight in chapter 3).
 Replace one hole at a time and rerun
 the check. Once all goals are gone, run `rzk typecheck` without the flag.
 Expect `Everything is ok!`. A strict check rejects unfinished worksheets.
 
 ## Route through the theory
-Chapters 2 and 4–6 are reading and project ideas for now.
+Chapters 4–6 are reading and project ideas for now.
 
 For **1–2**, use the [HoTT Book](https://homotopytypetheory.org/book/).
 For **3–6**, section numbers refer to [Riehl and Shulman](https://arxiv.org/abs/1705.07442).
@@ -74,11 +75,34 @@ you eliminate first. Which unit law now holds by computation? Prove both
 unit laws and associativity. Define the action of a function on paths
 and transport in a family. Derive naturality of a homotopy.
 
+<a id="chapter-2"></a>
+
 ### 2. Contractibility · HoTT §§3.3, 3.11 and 4.2
-Contract the type of pairs (y, p) with p a path from a fixed x to y.
-Prove that paths between any two points of a contractible type form a
-contractible type. Compare uniqueness of a candidate with contractibility
-of the pair consisting of the candidate and its witness.
+[Browse 02-contractibility](02-contractibility/)
+
+<a id="centers"></a>
+
+**[2.1. Centers of contraction](02-contractibility/01-centers.rzk.md)**
+
+- [2.1.1 Connect two solutions](02-contractibility/01-centers.rzk.md#211-connect-two-solutions)
+- [2.1.2 Let the endpoint vary](02-contractibility/01-centers.rzk.md#212-let-the-endpoint-vary)
+- [2.1.3 Revisit the circle](02-contractibility/01-centers.rzk.md#213-revisit-the-circle)
+
+<a id="path-spaces"></a>
+
+**[2.2. Paths in a contractible type](02-contractibility/02-paths.rzk.md)**
+
+- [2.2.1 Cancel a detour](02-contractibility/02-paths.rzk.md#221-cancel-a-detour)
+- [2.2.2 Compare the chosen route with any path](02-contractibility/02-paths.rzk.md#222-compare-the-chosen-route-with-any-path)
+- [2.2.3 Compare two arbitrary paths](02-contractibility/02-paths.rzk.md#223-compare-two-arbitrary-paths)
+
+<a id="witnesses"></a>
+
+**[2.3. Answers and witnesses](02-contractibility/03-witnesses.rzk.md)**
+
+- [2.3.1 Forget the certificate](02-contractibility/03-witnesses.rzk.md#231-forget-the-certificate)
+- [2.3.2 Tag the same answer twice](02-contractibility/03-witnesses.rzk.md#232-tag-the-same-answer-twice)
+- [2.3.3 Refute the converse](02-contractibility/03-witnesses.rzk.md#233-refute-the-converse)
 
 <a id="chapter-3"></a>
 

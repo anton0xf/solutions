@@ -92,4 +92,4 @@ for the second claim. As in 1.2, E stands for any desired conclusion.
 Why does this argument fail for the trivial group? Which type in this
 example has two distinguishable paths, and which one satisfies SetLaw?
 
-[Continue with directed edges in 3.1](../03-shapes/01-square.rzk.md).
+[Continue with centers of contraction in 2.1](../02-contractibility/01-centers.rzk.md).
