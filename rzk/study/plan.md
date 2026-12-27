@@ -4,20 +4,13 @@ between fibers respect the action of arrows when its type mentions no such
 law? Build up to this question by comparing the two routes around a square.
 
 ## Start here
-Work through the files in order. Each uses definitions from the previous
-ones. The local [project file](rzk.yaml) keeps unfinished exercises out
-of the parent project.
+Start with [1.1](#paths). Follow **1.1–1.4 → 3.1–3.3**, then return
+to chapter 2 before chapter 4. Chapter 2 explains uniqueness of composition,
+which we can postpone while working with shapes.
 
-**Equality paths first** · HoTT §§2.1–2.3 and 6.4
-
-- [A. What can a path do?](00a-paths.rzk.md) — reverse and join paths, compare unit laws and undo transport.
-- [B. Detect a loop with a switch](00b-loops.rzk.md) — distinguish a circle loop from reflexivity given a path of types that moves a label. The switch is an explicit hypothesis.
-
-**Directed edges next** · Compare reversal in A with the orientation of an edge.
-
-1. [Read a square](01-square.rzk.md) — recover two routes and a diagonal.
-2. [Cut the square](02-cut.rzk.md) — relate each route to that diagonal.
-3. [Glue the triangles](03-glue.rzk.md) — check what makes the pieces agree.
+Each numbered worksheet lives in its chapter below. For example, exercise
+1.4.2 is in `01-04-swap.rzk.md`. The [project file](rzk.yaml) loads these
+worksheets in study order independently of the parent project.
 
 From the repository root, with Rzk 0.11.6 on PATH, run
 
@@ -26,21 +19,53 @@ cd rzk/study
 rzk typecheck --allow-holes
 ```
 
-Expect 17 named goals initially (nine on paths and eight on squares). Replace one hole at a time and rerun
+Expect 29 named goals initially (21 in chapter 1 and eight in chapter 3).
+Replace one hole at a time and rerun
 the check. Once all goals are gone, run `rzk typecheck` without the flag.
 Expect `Everything is ok!`. A strict check rejects unfinished worksheets.
 
 ## Route through the theory
-Start with A and B in **1**, then work through the squares in **3**.
-Return to **2** before extracting composition in **4** and continue through
-**5–6**. The five worksheets above cover the opening part of this route.
+Chapters 2 and 4–6 are reading and project ideas for now.
 
 For **1–2**, use the [HoTT Book](https://homotopytypetheory.org/book/).
 For **3–6**, section numbers refer to [Riehl and Shulman](https://arxiv.org/abs/1705.07442).
 Try stating each result in Rzk before looking at the linked sHoTT proofs.
 
-### 1. Paths and transport · HoTT §§2.1–2.4
-After A and B, revisit concatenation by path induction. Change which path
+### 1. Paths and transport · HoTT §§2.1–2.4, 2.14 and 6.4
+<a id="paths"></a>
+
+**[1.1. What can a path do?](01-01-paths.rzk.md)**
+
+- [1.1.1 Read path induction](01-01-paths.rzk.md#111-read-path-induction)
+- [1.1.2 Predict which side computes](01-01-paths.rzk.md#112-predict-which-side-computes)
+- [1.1.3 Carry a value](01-01-paths.rzk.md#113-carry-a-value)
+
+<a id="loops"></a>
+
+**[1.2. Detect a loop with a switch](01-02-loops.rzk.md)**
+
+- [1.2.1 Distinguish the wire labels](01-02-loops.rzk.md#121-distinguish-the-wire-labels)
+- [1.2.2 Detect a nontrivial path in the universe](01-02-loops.rzk.md#122-detect-a-nontrivial-path-in-the-universe)
+- [1.2.3 Transfer the test to the circle](01-02-loops.rzk.md#123-transfer-the-test-to-the-circle)
+
+<a id="groups"></a>
+
+**[1.3. Paths and group isomorphisms](01-03-groups.rzk.md)**
+
+- [1.3.1 Read the structure](01-03-groups.rzk.md#131-read-the-structure)
+- [1.3.2 Package an isomorphism](01-03-groups.rzk.md#132-package-an-isomorphism)
+- [1.3.3 Read an isomorphism from a path](01-03-groups.rzk.md#133-read-an-isomorphism-from-a-path)
+
+<a id="swap"></a>
+
+**[1.4. A loop of groups](01-04-swap.rzk.md)**
+
+- [1.4.1 Exchange the factors](01-04-swap.rzk.md#141-exchange-the-factors)
+- [1.4.2 Build the automorphism](01-04-swap.rzk.md#142-build-the-automorphism)
+- [1.4.3 Turn the symmetry into a loop](01-04-swap.rzk.md#143-turn-the-symmetry-into-a-loop)
+- [1.4.4 Detect the loop](01-04-swap.rzk.md#144-detect-the-loop)
+
+**Further practice.** After 1.1, revisit concatenation by path induction. Change which path
 you eliminate first. Which unit law now holds by computation? Prove both
 unit laws and associativity. Define the action of a function on paths
 and transport in a family. Derive naturality of a homotopy.
@@ -52,7 +77,28 @@ contractible type. Compare uniqueness of a candidate with contractibility
 of the pair consisting of the candidate and its witness.
 
 ### 3. [Shapes and extension types](https://rzk-lang.github.io/sHoTT/simplicial-hott/02-simplicial-type-theory.rzk/) · §§2–3
-After the worksheets, transpose a square twice. Construct both degenerate
+<a id="square"></a>
+
+**[3.1. Read a square](03-01-square.rzk.md)**
+
+- [3.1.1 Complete both routes](03-01-square.rzk.md#311-complete-both-routes)
+- [3.1.2 Find a common diagonal](03-01-square.rzk.md#312-find-a-common-diagonal)
+
+<a id="cut"></a>
+
+**[3.2. Cut along the diagonal](03-02-cut.rzk.md)**
+
+- [3.2.1 The lower triangle](03-02-cut.rzk.md#321-the-lower-triangle)
+- [3.2.2 The upper triangle](03-02-cut.rzk.md#322-the-upper-triangle)
+
+<a id="glue"></a>
+
+**[3.3. Glue two triangles](03-03-glue.rzk.md)**
+
+- [3.3.1 Check the overlap](03-03-glue.rzk.md#331-check-the-overlap)
+- [3.3.2 Cover the square](03-03-glue.rzk.md#332-cover-the-square)
+
+**Further practice.** After 3.3, transpose a square twice. Construct both degenerate
 triangles from a single arrow. Describe a tetrahedron by coordinate
 inequalities, then omit one face at a time to obtain its four horns.
 

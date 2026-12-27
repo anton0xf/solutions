@@ -1,14 +1,16 @@
-# Warm-up A. What can a path do?
+# 1.1. What can a path do?
+[Study plan](plan.md#paths)
+
 Suppose a program carries a value of type P(x). An equality p from x to y
 lets us reuse it at type P(y). If x and y coincide, the input and output
 types agree. Must the value stay the same? Keep this question for the
-[next worksheet](00b-loops.rzk.md).
+[next worksheet](01-02-loops.rzk.md).
 
 ```rzk
 #lang rzk-1
 ```
 
-## A1. Read path induction
+## 1.1.1. Read path induction
 Fix x. To construct C(y, p) for every endpoint y and path p from x to y,
 `idJ` asks for C(x, refl). Its six arguments are the type, starting point,
 goal family, reflexive case, endpoint and path.
@@ -35,9 +37,9 @@ the endpoint of q. What can you return when q is reflexivity?
   := ?join
 ```
 
-## A2. Predict which side computes
+## 1.1.2. Predict which side computes
 Try reflexivity for both laws. For the remaining goal, let the endpoint
-of p vary. If you change which argument you induct on in A1, try again.
+of p vary. If you change which argument you induct on in 1.1.1, try again.
 
 ```rzk
 #def join-right (A : U) (x y : A) (p : x = y)
@@ -49,7 +51,7 @@ of p vary. If you change which argument you induct on in A1, try again.
   := ?leftUnit
 ```
 
-## A3. Carry a value
+## 1.1.3. Carry a value
 For transport, the goal family returns a function. When the path is
 reflexivity we can use the identity function.
 

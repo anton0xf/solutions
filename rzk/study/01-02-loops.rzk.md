@@ -1,4 +1,6 @@
-# Warm-up B. Detect a loop with a switch
+# 1.2. Detect a loop with a switch
+[Study plan](plan.md#loops)
+
 Imagine two wires running around a ring. Join each end to its own start
 or cross the connections at the seam. Follow one wire for a full turn.
 In both cases you return to the same position on the ring. Which wire
@@ -14,11 +16,11 @@ are you on?
 
 The circle has a point constructor and a path constructor. Both `turn`
 and `refl` run from north to north. Why can't we use path induction
-to show they agree? In [A1](00a-paths.rzk.md) the second endpoint
+to show they agree? In [1.1.1](01-01-paths.rzk.md) the second endpoint
 varied. Try writing the goal p = refl when p goes from north to an
 arbitrary y. Do the two sides even have the same type?
 
-## B1. Distinguish the wire labels
+## 1.2.1. Distinguish the wire labels
 If off equalled on, transporting the unique value of Unit along that
 equality could produce a value of any requested type E. We use this
 form of contradiction throughout.
@@ -31,7 +33,7 @@ form of contradiction throughout.
   := ?separate
 ```
 
-## B2. Detect a nontrivial path in the universe
+## 1.2.2. Detect a nontrivial path in the universe
 A path s from Bit to itself lives in U. Observe it by carrying off
 in the family that assigns each type to itself.
 
@@ -53,11 +55,11 @@ labels is easy to write, but its type is Bit → Bit. To obtain s from
 that equivalence one could use univalence with its transport rule.
 We assume only the indicated behavior at off. No global axiom is added.
 
-## B3. Transfer the test to the circle
+## 1.2.3. Transfer the test to the circle
 To define a family on Circle, choose its fiber at north and say how the
 fiber is identified with itself along turn. The generated recursor takes
 exactly these data after the target universe. For straight wiring use
-s = refl. For crossed wiring take s and moves from B2.
+s = refl. For crossed wiring take s and moves from 1.2.2.
 
 ```rzk
 #def wires (s : Bit = Bit) : Circle → U := rec-Circle U Bit s
@@ -90,5 +92,4 @@ First derive the equality needed by detect, then finish the argument.
 **Optional.** Does returning to the starting wire after two turns show
 that two turns equal reflexivity? Try a detector with three wires.
 
-Next, [read a square](01-square.rzk.md). Compare an edge with an equality
-path. Which operation from A1 would require reversing a directed interval?
+[Next, ask which paths preserve group operations](01-03-groups.rzk.md).

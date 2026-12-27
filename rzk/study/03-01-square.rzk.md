@@ -1,5 +1,8 @@
-# 1. Read a square
+# 3.1. Read a square
+[Study plan](plan.md#square)
+
 A naturality square has two routes from the same source to the same target.
+Which operation from 1.1 would require reversing a directed interval?
 Before comparing composites, can we recover the four arrows and a diagonal
 from a single map σ? Work in an arbitrary type A. We have no composition yet.
 
@@ -31,7 +34,7 @@ fixed. The two boundary clauses let Rzk check the orientation for us.
   := \ t → σ (t , 0₂)
 ```
 
-## 1.1 • Complete both routes
+## 3.1.1. Complete both routes
 Read each target type before filling the hole. Which coordinate stays fixed?
 Try swapping the coordinates in one answer. Which endpoint fails first?
 
@@ -49,7 +52,7 @@ Try swapping the coordinates in one answer. Which endpoint fails first?
   := ?top
 ```
 
-## 1.2 • Find a common diagonal
+## 3.1.2. Find a common diagonal
 Go directly from a to d. Can you do this without a case split?
 
 ```rzk
@@ -59,4 +62,4 @@ Go directly from a to d. Can you do this without a case split?
 ```
 
 Predict what happens to each of the five edges when you exchange the axes.
-[Use that symmetry to cut the square](02-cut.rzk.md).
+[Use that symmetry to cut the square](03-02-cut.rzk.md).
