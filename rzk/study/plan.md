@@ -8,6 +8,13 @@ Work through the files in order. Each uses definitions from the previous
 ones. The local [project file](rzk.yaml) keeps unfinished exercises out
 of the parent project.
 
+**Equality paths first** · HoTT §§2.1–2.3 and 6.4
+
+- [A. What can a path do?](00a-paths.rzk.md) — reverse and join paths, compare unit laws and undo transport.
+- [B. Detect a loop with a switch](00b-loops.rzk.md) — distinguish a circle loop from reflexivity given a path of types that moves a label. The switch is an explicit hypothesis.
+
+**Directed edges next** · Compare reversal in A with the orientation of an edge.
+
 1. [Read a square](01-square.rzk.md) — recover two routes and a diagonal.
 2. [Cut the square](02-cut.rzk.md) — relate each route to that diagonal.
 3. [Glue the triangles](03-glue.rzk.md) — check what makes the pieces agree.
@@ -19,21 +26,21 @@ cd rzk/study
 rzk typecheck --allow-holes
 ```
 
-Expect eight named goals initially. Replace one hole at a time and rerun
+Expect 17 named goals initially (nine on paths and eight on squares). Replace one hole at a time and rerun
 the check. Once all goals are gone, run `rzk typecheck` without the flag.
 Expect `Everything is ok!`. A strict check rejects unfinished worksheets.
 
 ## Route through the theory
-Start at **3**. Use **1** when a path calculation gets in the way and
-**2** before extracting composition in **4**. Continue through **5–6**.
-Only the three worksheets above are included so far.
+Start with A and B in **1**, then work through the squares in **3**.
+Return to **2** before extracting composition in **4** and continue through
+**5–6**. The five worksheets above cover the opening part of this route.
 
 For **1–2**, use the [HoTT Book](https://homotopytypetheory.org/book/).
 For **3–6**, section numbers refer to [Riehl and Shulman](https://arxiv.org/abs/1705.07442).
 Try stating each result in Rzk before looking at the linked sHoTT proofs.
 
 ### 1. Paths and transport · HoTT §§2.1–2.4
-Define inverses and concatenation by path induction. Change which path
+After A and B, revisit concatenation by path induction. Change which path
 you eliminate first. Which unit law now holds by computation? Prove both
 unit laws and associativity. Define the action of a function on paths
 and transport in a family. Derive naturality of a homotopy.

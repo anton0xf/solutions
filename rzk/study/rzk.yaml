@@ -1,4 +1,6 @@
 include:
+  - '00a-paths.rzk.md'
+  - '00b-loops.rzk.md'
   - '01-square.rzk.md'
   - '02-cut.rzk.md'
   - '03-glue.rzk.md'
