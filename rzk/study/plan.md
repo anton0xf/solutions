@@ -1,7 +1,9 @@
 # Rzk study plan
-After Warmup, pause Yoneda at *Naturality is automatic*. Why should a map
-between fibers respect the action of arrows when its type mentions no such
-law? Build up to this question by comparing the two routes around a square.
+The goal of this course is to explore the type theory underlying Rzk and learn how to use it to develop synthetic category theory.
+
+We begin with identity types and paths, explore contractibility and its relationship to uniqueness, and then introduce directed shapes and extension types.
+
+Along the way, we will investigate how familiar categorical structures arise from the geometry of types. Why do functions automatically preserve composition? Why is naturality automatic? What makes these properties consequences of the theory itself?
 
 ## Start here
 Work through [1. Paths](#paths) → [2. Contractibility](#centers) →
@@ -9,8 +11,9 @@ Work through [1. Paths](#paths) → [2. Contractibility](#centers) →
 a solution includes a witness. In chapter 3 we build the triangles
 that will serve as witnesses for composition.
 
-Only chapters with worksheets have folders. For example, exercise
-1.4.2 is in `01-paths/04-swap.rzk.md`. The [project file](rzk.yaml) loads these
+Eqch chapter has its own forlder. 
+For example, exercise 1.4.2 is in `01-paths/04-swap.rzk.md`. 
+The [project file](rzk.yaml) loads these
 worksheets in study order independently of the parent project.
 
 From the repository root, with Rzk 0.11.6 on PATH, run
@@ -21,8 +24,8 @@ rzk typecheck --allow-holes
 ```
 
 Expect 44 named goals initially (21 in chapter 1, 15 in chapter 2 and eight in chapter 3).
-Replace one hole at a time and rerun
-the check. Once all goals are gone, run `rzk typecheck` without the flag.
+Replace one hole at a time and rerun the check. 
+Once all goals are gone, run `rzk typecheck` without the flag.
 Expect `Everything is ok!`. A strict check rejects unfinished worksheets.
 
 ## Route through the theory
