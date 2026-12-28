@@ -72,6 +72,8 @@
 **Для углубления после игры**
 
 * [HoTTEST Summer School 2022](https://martinescardo.github.io/HoTTEST-Summer-School/). В лекциях 4–6 Дэн Ликата разбирает высшие индуктивные типы, зависимую элиминацию и фундаментальную группу окружности. Попробуй решить задания школы без подсказок игры.
+* Anders Mörtberg — [введение в Cubical Agda на HoTTEST 2022](https://www.youtube.com/watch?v=x4cz1OgpU3M) и [конспект лекции 7](https://martinescardo.github.io/HoTTEST-Summer-School/Lecture7-notes.html). Посмотри, как пути задаются функциями из интервала и как из этого получается функциональная экстенсиональность.
+* К упражнению Rzk 1.2 — [доклад Мёртберга на Every Proof Assistant](https://vimeo.com/459020971) и [код доклада](https://agda.github.io/cubical/Cubical.Talks.EPA2020.html). Найди `notPath` в разделе Booleans. Почему в Cubical Agda для `transport notPath true ≡ false` хватает `refl`, а в Rzk для `moves` понадобилось доказательство?
 * [CQTS, Introduction to Homotopy Type Theory in Cubical Agda](https://cqts.github.io/introduction-to-cubical/index.html). Во второй части учебника обратись к §2.6 об унивалентности, если интересно, как вычисляется перенос. В §2.8 разбираются множества и высшие типы.
 * [Стандартная библиотека Cubical Agda](https://github.com/agda/cubical). Сравни собственные определения с библиотечными.
 
