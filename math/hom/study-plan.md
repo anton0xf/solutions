@@ -36,8 +36,8 @@
 
 **Дополнительно**
 
-* **Видео: [Канал 3Blue1Brown на YouTube](https://youtube.com)**
-  * *Что смотреть:* Выпуски про *Winding numbers* (индекс намотки) и *Group theory & Topology* (вводные видео о петлях, накрытиях и топологических инвариантах).
+* [3Blue1Brown — Topology](https://www.3blue1brown.com/?topic=topology)
+  * Начни с [Winding numbers and domain coloring](https://www.3blue1brown.com/?lesson=winding-numbers&topic=topology). Проследи, как по смене цветов вдоль замкнутой кривой можно определить число оборотов её образа вокруг нуля. Сравни с подсчётом оборотов по высоте на винтовой линии.
 * **Блог с визуальными разборами: [Math3ma (Tai-Danae Bradley)](https://math3ma.com)**
   * *Что читать:* Заметка [What is a Fibration? (Math3ma)](https://math3ma.com) и раздел [Category Theory on Math3ma](https://math3ma.com). Короткое и ясное объяснение с иллюстрациями, чем расслоение (*fibration*) отличается от прямого произведения и в чём суть свойства поднятия путей (*path lifting*).
 
