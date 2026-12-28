@@ -29,7 +29,8 @@ Once all goals are gone, run `rzk typecheck` without the flag.
 Expect `Everything is ok!`. A strict check rejects unfinished worksheets.
 
 ## Route through the theory
-Chapters 4–6 are reading and project ideas for now.
+Chapters 4–6 are reading and project ideas for now. For extra exercises,
+see the [Yoneda Game guide](#optional-practice-in-rzk).
 
 Try stating each result in Rzk before looking at the linked sHoTT proofs.
 
@@ -187,8 +188,26 @@ inspect the square (t, s) ↦ α(s)(f(t)). Identify its edges and apply **4**.
 Fix the starting point of a lift to get covariant action. Fix its endpoint
 to get contravariant action. Show that Hom(−, a) has the latter structure.
 For a fiberwise map, compare the image of a lift with the chosen lift
-in the target family (Riehl and Shulman, Proposition 8.17). Resume Yoneda Game, prove
-the lemma and derive full faithfulness of the Yoneda embedding.
+in the target family (Riehl and Shulman, Proposition 8.17).
+Prove the Yoneda lemma for a contravariant family. Specialize it to
+Hom(−, b) to derive full faithfulness of the Yoneda embedding.
+
+## Optional practice in Rzk
+[The ∞-Yoneda Game](https://rzk-lang.github.io/yoneda-game/) builds up to
+the case of two representable families. You can start the course without
+playing the game. Use the table to find a related exercise or to see
+where a topic from the game appears in the course.
+
+| Game section, in play order | Course section | What to compare |
+| --- | --- | --- |
+| Paths and path algebra | [1.1](#paths) | Apply a function to a path, reverse paths and concatenate them. |
+| Sigma types | [1.3](#groups), [2.3](#witnesses) | Build dependent pairs and project an equality to the first components. |
+| Contractible types | [2.1](#centers) | Connect two points through the center of contraction. |
+| Equivalences and function extensionality | [1.2](#loops), 6 | Compare the two inverse laws in 1.2. In chapter 6, use function extensionality to turn pointwise equalities into a path of functions. |
+| Morphisms, triangles, and functions | [3.2](#cut), 4–5 | Read triangle boundaries, construct unit triangles and map arrows along a function. |
+| Composition and unit laws | 4 | Extract a composite and its witness, then use uniqueness to prove both unit laws. |
+| Naturality of representable transformations | [3.1–3.3](#square), 4–6 | Compare the two routes around a square. The game treats representables, while chapter 6 also uses lifts for general families. |
+| Proving the Yoneda lemma | 6 | Evaluate at the identity and construct the inverse by composition. This gives the full faithfulness case above. |
 
 ## Further reading
 - [Could ∞-Category Theory Be Taught to Undergraduates?](https://emilyriehl.github.io/files/undergraduates.pdf) for geometric motivation.
