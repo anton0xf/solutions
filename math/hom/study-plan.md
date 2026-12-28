@@ -19,12 +19,13 @@
 
 ## 2. Пошаговый маршрут изучения
 
-| Этап | Материалы | Главная задача |
-| :--- | :--- | :--- |
-| **1. Визуальная интуиция** | [Unwinding Spaces](https://theaxiomacademy.org/learn/algtop-intro-unwinding-spaces) и [лекция Тараса Панова](https://teach-in.ru/lecture/2022-04-11-Panov) | Проследить за поднятием петли и сравнить накрытия с двумя и бесконечным числом листов. |
-| **2. Основы HoTT** (1 неделя) | Лекции Дэна Ликаты + *The HoTT Book* (гл. 1, 2, 4) | Понять, как типы становятся пространствами, равенство — путями, а зависимые типы — расслоениями. |
-| **3. Практика в коде** | [The HoTT Game](https://thehottgameguide.readthedocs.io/en/latest/) на Cubical Agda параллельно с [курсом Rzk](../../rzk/study/plan.md) | Построить двулистное накрытие и перейти от чётности числа оборотов к целому числу. |
-| **4. Категориальная семантика** (опционально) | Барт Якобс, Эмили Риль | Связать зависимые типы с расслоениями Гротендика и $\infty$-группоидами. |
+* **1. Визуальная интуиция.** Проследить за поднятием петли и сравнить накрытия с двумя и бесконечным числом листов. Материалы — [Unwinding Spaces](https://theaxiomacademy.org/learn/algtop-intro-unwinding-spaces) и [лекция Тараса Панова](https://teach-in.ru/lecture/2022-04-11-Panov).
+
+* **2. Основы HoTT** (1 неделя). Понять, как типы становятся пространствами, равенство — путями, а зависимые типы — расслоениями. Материалы — [Слайды Дэна Ликаты](https://dlicata.wescreates.wesleyan.edu/pubs/l16icfp/l16icfpslides.pdf) и [The HoTT Book](https://homotopytypetheory.org/book/), главы 1, 2 и 4.
+
+* **3. Практика в коде.** Построить двулистное накрытие и перейти от чётности числа оборотов к целому числу. Материалы — [The HoTT Game](https://thehottgameguide.readthedocs.io/en/latest/) на Cubical Agda параллельно с [курсом Rzk](../../rzk/study/plan.md).
+
+* **4. Категориальная семантика** (по желанию). Как интерпретировать зависимый тип и подстановку в нём? Начни со [слайдов Шульмана](https://home.sandiego.edu/~shulman/hottminicourse2012/03models-handout4up.pdf#page=2). Для углубления — книга [Барта Якобса, *Categorical Logic and Type Theory*](https://www.cs.ru.nl/B.Jacobs/CLT/bookinfo.html), глава 1. В статье [*Could ∞-Category Theory Be Taught to Undergraduates?*](https://emilyriehl.github.io/files/undergraduates.pdf) Эмили Риль показывает, как изучать категории средствами теории типов.
 
 ---
 
@@ -63,11 +64,11 @@
 ### Вариант 1. Cubical Agda
 Начни с [The HoTT Game](https://thehottgameguide.readthedocs.io/en/latest/). Игру можно проходить параллельно с первыми двумя главами [плана Rzk](../../rzk/study/plan.md).
 
-| Когда | Задания в The HoTT Game | Что сравнить |
-| --- | --- | --- |
-| Rzk 1.1 | В разделе Trinitarianism пройди [Quest 4](https://thehottgameguide.readthedocs.io/en/latest/0-trinitarianism/quest-4.html) и [Quest 5](https://thehottgameguide.readthedocs.io/en/latest/0-trinitarianism/quest-5.html). К заданиям 0–3 обращайся по мере необходимости. | Как записываются обычные и зависимые пути? |
-| Rzk 1.2 | В разделе Fundamental Group of the Circle начни с [Quest 0](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-0.html), особенно части 2. | Как из перестановки получить путь между типами? В Rzk унивалентность передаётся параметром. В Cubical Agda проследи, как действует `flipPath`. |
-| После второй главы Rzk | Продолжи [Quest 1](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-1.html), затем пройди задания 2 и [3](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-3.html) того же раздела. | Замени два листа целыми числами. Как восстановить петлю по числу оборотов и доказать, что обе конструкции взаимно обратны? |
+* **Rzk 1.1.** В разделе Trinitarianism пройди [Quest 4](https://thehottgameguide.readthedocs.io/en/latest/0-trinitarianism/quest-4.html) и [Quest 5](https://thehottgameguide.readthedocs.io/en/latest/0-trinitarianism/quest-5.html). К заданиям 0–3 обращайся по мере необходимости. Как записываются обычные и зависимые пути?
+
+* **Rzk 1.2.** В разделе Fundamental Group of the Circle начни с [Quest 0](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-0.html), особенно части 2. Как из перестановки получить путь между типами? В Rzk унивалентность передаётся параметром. В Cubical Agda проследи, как действует `flipPath`.
+
+* **После второй главы Rzk.** Продолжи [Quest 1](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-1.html), затем пройди задания 2 и [3](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-3.html) того же раздела. Замени два листа целыми числами. Как восстановить петлю по числу оборотов и доказать, что обе конструкции взаимно обратны?
 
 **Для углубления после игры**
 
@@ -88,11 +89,15 @@
 
 ---
 
-## 6. Этап 4: Связь с теорией категорий и высшими категориями
+## 6. Этап 4. Категориальная семантика и синтетическая теория категорий
+Для первых трёх этапов этот материал не требуется.
 
-* **Книга: [Bart Jacobs — Categorical Logic and Type Theory (Elsevier)](https://elsevier.com)**
-  * Фундаментальный труд о том, как зависимые типы моделируются **расслоениями Гротендика** (*Grothendieck fibrations* / *Comprehension categories*).
-* **Обзорные материалы по CwF (*Categories with Families*):**
-  * Статьи Питера Дибьера (*Peter Dybjer — Internal Type Theory*) и Мартина Хофманна (*Martin Hofmann — Syntax and Semantics of Dependent Types*) о категориальной семантике контекстов, подстановок и зависимых типов.
-* **Заметки по синтетической теории высших категорий: [Emily Riehl — Synthetic Higher Category Theory (PDF)](https://github.io)**
-  * Взгляд сверху на то, как гомотопическая теория типов выступает внутренним языком $\infty$-группоидов и высших категорий.
+### Как интерпретировать зависимые типы в категории?
+1. [Math3ma, *Limits and Colimits, Part 3*](https://www.math3ma.com/blog/limits-and-colimits-part-3). Если термин *pullback* (расслоенное произведение) незнаком, начни с третьего примера предела в категории множеств. Для функций $f:X \\to Z$ и $g:Y \\to Z$ собери пары $(x,y)$, для которых $f(x)=g(y)$. Какое универсальное свойство выполняют две проекции?
+2. [Майкл Шульман, *Categorical Models of Homotopy Type Theory*](https://home.sandiego.edu/~shulman/hottminicourse2012/03models-handout4up.pdf), с. 2 PDF. Рассмотри проекцию $\\sum_{x:A} B(x) \\to A$. Что получится, если взять её расслоенное произведение с $f:C \\to A$? Сравни слой над $c$ с типом $B(f(c))$. Так подстановка получает геометрический смысл.
+3. [Барт Якобс, *Categorical Logic and Type Theory*](https://www.cs.ru.nl/B.Jacobs/CLT/bookinfo.html). На странице автора есть оглавление книги. В главе 1, *Introduction to fibred category theory*, разбери, как расслоения Гротендика описывают переход между слоями при замене базы.
+
+Для углубления в категории с семействами (CwF) см. [Peter Dybjer, *Internal Type Theory*](https://doi.org/10.1007/BFb0059396) и [Martin Hofmann, *Syntax and Semantics of Dependent Types*](https://doi.org/10.1017/CBO9780511526619.004). Проследи, как в модели представлены контексты, подстановки и термы.
+
+### Как изучать категории внутри теории типов?
+[Эмили Риль, *Could ∞-Category Theory Be Taught to Undergraduates?*](https://emilyriehl.github.io/files/undergraduates.pdf) — обзорная статья о том, как перейти от путей к направленным стрелкам и выразить композицию через заполнение треугольников. Сопоставь эту конструкцию с главами 3–4 [плана Rzk](../../rzk/study/plan.md).
