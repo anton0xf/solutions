@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="185" viewBox="0 0 760 185" font-family="DejaVu Sans, sans-serif">
-<title>The same input has two different observed outputs under the stated hypothesis.</title>
+<title>The same input has two different observed outputs under univalence.</title>
 <defs><marker id="m5eead4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#5eead4"/></marker><marker id="mc4abff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c4abff"/></marker></defs>
 <rect width="760" height="185" fill="#101b31" rx="16"/>
 <text x="155" y="62.6" fill="#f1f5ff" font-size="23" text-anchor="middle">off</text>
@@ -9,5 +9,5 @@
 <text x="155" y="152.6" fill="#f1f5ff" font-size="23" text-anchor="middle">off</text>
 <text x="605" y="152.6" fill="#f1f5ff" font-size="23" text-anchor="middle">on</text>
 <path d="M191 145 L572 145" fill="none" stroke="#c4abff" stroke-width="3" marker-end="url(#mc4abff)"/>
-<text x="381.5" y="129.6" fill="#c4abff" font-size="20" text-anchor="middle">observe s   (given moves)</text>
+<text x="381.5" y="129.6" fill="#c4abff" font-size="20" text-anchor="middle">observe (s u)</text>
 </svg>
