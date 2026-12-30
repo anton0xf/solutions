@@ -57,8 +57,9 @@ and §§2.7 and 2.14 for dependent pairs and equality of structures.
 
 **Before 1.2.** Draw a loop in [Unwinding Spaces](https://theaxiomacademy.org/learn/algtop-intro-unwinding-spaces).
 The lift to the helix records the number of turns. What survives if you
-keep only the parity of the endpoint? For the definition, examples and
-path lifting, see [Panov, lecture 16](https://teach-in.ru/lecture/2022-04-11-Panov) at 52:48, 57:54 and 1:16:40 (Russian).
+keep only the parity of the endpoint? Compare the [three covers of the circle](../../math/hom/study-plan.md#covers).
+[Panov’s course](https://teach-in.ru/course/geometry-4-lectures-panov) introduces
+covering spaces and path lifting in [lecture 16](https://teach-in.ru/lecture/2022-04-11-Panov) (Russian).
 
 - [1.2.1 Distinguish the wire labels](01-paths/02-loops.rzk.md#121-distinguish-the-wire-labels)
 - [1.2.2 Detect a nontrivial path in the universe](01-paths/02-loops.rzk.md#122-detect-a-nontrivial-path-in-the-universe) — derive the switch path and its action from univalence.
@@ -67,7 +68,8 @@ path lifting, see [Panov, lecture 16](https://teach-in.ru/lecture/2022-04-11-Pan
 **After 1.2.** Compare [The HoTT Game · Working with the Circle](https://thehottgameguide.readthedocs.io/en/latest/1-fundamental-group/quest-0.html),
 Parts 1–2. Find the counterparts of `flip-equiv`, `s` and `moves`.
 Which proof in Rzk needs the explicit univalence parameter? See the
-[parallel HoTT study plan](../../math/hom/study-plan.md) for the Agda route.
+[circle exercises in the HoTT study plan](../../math/hom/study-plan.md#circle-practice)
+to go from parity to the winding number in Cubical Agda.
 
 <a id="groups"></a>
 
